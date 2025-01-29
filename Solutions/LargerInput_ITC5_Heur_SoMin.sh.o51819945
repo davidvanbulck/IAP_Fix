@@ -1,0 +1,2222 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 422
+Slot 1 has bound 185
+Slot 2 has bound 0
+Slot 3 has bound 238
+Slot 4 has bound 85
+Slot 5 has bound 0
+Slot 6 has bound 222
+Slot 7 has bound 115
+Slot 8 has bound 0
+Slot 9 has bound 307
+Slot 10 has bound 99
+Slot 11 has bound 0
+Slot 12 has bound 253
+Slot 13 has bound 71
+Slot 14 has bound 0
+Slot 15 has bound 297
+Slot 16 has bound 155
+Slot 17 has bound 0
+Slot 18 has bound 244
+Slot 19 has bound 89
+Slot 20 has bound 0
+Slot 21 has bound 217
+Slot 22 has bound 126
+Slot 23 has bound 0
+Slot 24 has bound 303
+Slot 25 has bound 84
+Slot 26 has bound 0
+Slot 27 has bound 216
+Slot 28 has bound 134
+Slot 29 has bound 0
+Slot 30 has bound 321
+Slot 31 has bound 123
+Slot 32 has bound 0
+Slot 33 has bound 112
+Slot 34 has bound 115
+Slot 35 has bound 0
+Slot 36 has bound 249
+Slot 37 has bound 328
+Slot 0 chosen
+New bound: 422
+Slot 1 has bound 31
+Slot 2 has bound 0
+Slot 3 has bound 58
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 49
+Slot 7 has bound 19
+Slot 8 has bound 0
+Slot 9 has bound 88
+Slot 10 has bound 16
+Slot 11 has bound 0
+Slot 12 has bound 51
+Slot 13 has bound 1
+Slot 14 has bound 0
+Slot 15 has bound 87
+Slot 16 has bound 20
+Slot 17 has bound 0
+Slot 18 has bound 51
+Slot 19 has bound 12
+Slot 20 has bound 0
+Slot 21 has bound 34
+Slot 22 has bound 14
+Slot 23 has bound 0
+Slot 24 has bound 78
+Slot 25 has bound 6
+Slot 26 has bound 0
+Slot 27 has bound 56
+Slot 28 has bound 13
+Slot 29 has bound 0
+Slot 30 has bound 65
+Slot 31 has bound 13
+Slot 32 has bound 0
+Slot 33 has bound 8
+Slot 34 has bound 18
+Slot 35 has bound 0
+Slot 36 has bound 48
+Slot 37 has bound 79
+Slot 9 chosen
+New bound: 510
+Slot 1 has bound 2
+Slot 2 has bound 0
+Slot 3 has bound 10
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 13
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 7
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 32
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 9
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 2
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 21
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 10
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 20
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 9
+Slot 37 has bound 25
+Slot 15 chosen
+New bound: 542
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 1
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 1
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 2
+Slot 37 chosen
+New bound: 544
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 1 chosen
+New bound: 544
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 2 chosen
+New bound: 544
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 3 chosen
+New bound: 544
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 4 chosen
+New bound: 544
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 5 chosen
+New bound: 544
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 6 chosen
+New bound: 544
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 7 chosen
+New bound: 544
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 8 chosen
+New bound: 544
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 10 chosen
+New bound: 544
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 11 chosen
+New bound: 544
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 12 chosen
+New bound: 544
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 13 chosen
+New bound: 544
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 14 chosen
+New bound: 544
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 16 chosen
+New bound: 544
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 17 chosen
+New bound: 544
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 18 chosen
+New bound: 544
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 19 chosen
+New bound: 544
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 20 chosen
+New bound: 544
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 21 chosen
+New bound: 544
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 22 chosen
+New bound: 544
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 23 chosen
+New bound: 544
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 24 chosen
+New bound: 544
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 25 chosen
+New bound: 544
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 26 chosen
+New bound: 544
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 27 chosen
+New bound: 544
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 28 chosen
+New bound: 544
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 29 chosen
+New bound: 544
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 30 chosen
+New bound: 544
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 31 chosen
+New bound: 544
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 32 chosen
+New bound: 544
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 33 chosen
+New bound: 544
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 34 chosen
+New bound: 544
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 35 chosen
+New bound: 544
+Slot 36 has bound 0
+Slot 36 chosen
+New bound: 544
+All slots considered. Have a look at total inv needed...
+Bound min: 545 thanks to: 2
+Bound min: 545 thanks to: 1
+Bound min: 546 thanks to: 2
+Bound min: 546 thanks to: 1
+Bound min: 547 thanks to: 2
+Bound min: 547 thanks to: 1
+Bound min: 548 thanks to: 2
+Bound min: 548 thanks to: 1
+Bound min: 549 thanks to: 2
+Bound min: 549 thanks to: 1
+Bound min: 550 thanks to: 2
+Bound min: 550 thanks to: 1
+Bound min: 551 thanks to: 2
+Bound min: 551 thanks to: 1
+Bound min: 552 thanks to: 2
+Bound min: 552 thanks to: 1
+Bound min: 553 thanks to: 2
+Bound min: 553 thanks to: 1
+Bound min: 554 thanks to: 2
+Bound min: 554 thanks to: 1
+Bound min: 555 thanks to: 2
+Bound min: 555 thanks to: 1
+Bound min: 556 thanks to: 2
+Bound min: 556 thanks to: 1
+Bound min: 557 thanks to: 2
+Bound min: 557 thanks to: 1
+Bound min: 558 thanks to: 2
+Bound min: 558 thanks to: 1
+Bound min: 559 thanks to: 2
+Bound min: 559 thanks to: 1
+Bound min: 560 thanks to: 2
+Bound min: 560 thanks to: 1
+Bound min: 561 thanks to: 2
+Bound min: 561 thanks to: 1
+Bound min: 562 thanks to: 2
+Bound min: 562 thanks to: 1
+Bound min: 563 thanks to: 2
+Bound min: 563 thanks to: 1
+Bound min: 564 thanks to: 2
+Bound min: 564 thanks to: 1
+Bound min: 565 thanks to: 2
+Bound min: 565 thanks to: 1
+Bound min: 566 thanks to: 2
+Bound min: 566 thanks to: 1
+Bound min: 567 thanks to: 2
+Bound min: 567 thanks to: 1
+Bound min: 568 thanks to: 2
+Bound min: 568 thanks to: 1
+Bound min: 569 thanks to: 2
+Bound min: 569 thanks to: 1
+Bound min: 570 thanks to: 2
+Bound min: 570 thanks to: 1
+Bound min: 571 thanks to: 2
+Bound min: 571 thanks to: 1
+Bound min: 572 thanks to: 2
+Bound min: 572 thanks to: 1
+Bound min: 573 thanks to: 2
+Bound min: 573 thanks to: 1
+Bound min: 574 thanks to: 2
+Bound min: 574 thanks to: 1
+Bound min: 575 thanks to: 2
+Bound min: 575 thanks to: 1
+Bound min: 576 thanks to: 2
+Bound min: 576 thanks to: 1
+Bound min: 577 thanks to: 2
+Bound min: 577 thanks to: 1
+Bound min: 578 thanks to: 2
+Bound min: 578 thanks to: 1
+Bound min: 579 thanks to: 2
+Bound min: 579 thanks to: 1
+Bound min: 580 thanks to: 2
+Bound min: 580 thanks to: 1
+Bound min: 581 thanks to: 2
+Bound min: 581 thanks to: 1
+Bound min: 582 thanks to: 2
+Bound min: 582 thanks to: 1
+Bound min: 583 thanks to: 2
+Bound min: 583 thanks to: 1
+Bound min: 584 thanks to: 2
+Bound min: 584 thanks to: 1
+Bound min: 585 thanks to: 2
+Bound min: 585 thanks to: 1
+Bound min: 586 thanks to: 2
+Bound min: 586 thanks to: 1
+Bound min: 587 thanks to: 2
+Bound min: 587 thanks to: 1
+Bound min: 588 thanks to: 2
+Bound min: 588 thanks to: 1
+Bound min: 589 thanks to: 2
+Bound min: 589 thanks to: 1
+Bound min: 590 thanks to: 2
+Bound min: 590 thanks to: 1
+Bound min: 591 thanks to: 2
+Bound min: 591 thanks to: 1
+Bound min: 592 thanks to: 2
+Bound min: 592 thanks to: 1
+Bound min: 593 thanks to: 2
+Bound min: 593 thanks to: 1
+Bound min: 594 thanks to: 2
+Bound min: 594 thanks to: 1
+Bound min: 595 thanks to: 2
+Bound min: 595 thanks to: 1
+Bound min: 596 thanks to: 2
+Bound min: 596 thanks to: 1
+Bound min: 597 thanks to: 2
+Bound min: 597 thanks to: 1
+Bound min: 598 thanks to: 2
+Bound min: 598 thanks to: 1
+Bound min: 599 thanks to: 2
+Bound min: 599 thanks to: 1
+Bound min: 600 thanks to: 2
+Bound min: 600 thanks to: 1
+Bound min: 601 thanks to: 2
+Bound min: 601 thanks to: 1
+Bound min: 602 thanks to: 2
+Bound min: 602 thanks to: 1
+Bound min: 603 thanks to: 2
+Bound min: 603 thanks to: 1
+Bound min: 604 thanks to: 2
+Bound min: 604 thanks to: 1
+Bound min: 605 thanks to: 2
+Bound min: 605 thanks to: 1
+Bound min: 606 thanks to: 2
+Bound min: 606 thanks to: 1
+Bound min: 607 thanks to: 2
+Bound min: 607 thanks to: 1
+Bound min: 608 thanks to: 2
+Bound min: 608 thanks to: 1
+Bound min: 609 thanks to: 2
+Bound min: 609 thanks to: 1
+Bound min: 610 thanks to: 2
+Bound min: 610 thanks to: 1
+Bound min: 611 thanks to: 2
+Bound min: 611 thanks to: 1
+Bound min: 612 thanks to: 2
+Bound min: 612 thanks to: 1
+Bound min: 613 thanks to: 2
+Bound min: 613 thanks to: 1
+Bound min: 614 thanks to: 2
+Bound min: 614 thanks to: 1
+Bound min: 615 thanks to: 2
+Bound min: 615 thanks to: 1
+Bound min: 616 thanks to: 2
+Bound min: 616 thanks to: 1
+Bound min: 617 thanks to: 2
+Bound min: 617 thanks to: 1
+Bound min: 618 thanks to: 2
+Bound min: 618 thanks to: 1
+Bound min: 619 thanks to: 2
+Bound min: 619 thanks to: 1
+Bound min: 620 thanks to: 2
+Bound min: 620 thanks to: 1
+Bound min: 621 thanks to: 2
+Bound min: 621 thanks to: 1
+Bound min: 622 thanks to: 2
+Bound min: 622 thanks to: 1
+Bound min: 623 thanks to: 2
+Bound min: 623 thanks to: 1
+Bound min: 624 thanks to: 2
+Bound min: 624 thanks to: 1
+Bound min: 625 thanks to: 2
+Bound min: 625 thanks to: 1
+Bound min: 626 thanks to: 2
+Bound min: 626 thanks to: 1
+Bound min: 627 thanks to: 2
+Bound min: 627 thanks to: 1
+Bound min: 628 thanks to: 2
+Bound min: 628 thanks to: 1
+Bound min: 629 thanks to: 2
+Bound min: 629 thanks to: 1
+Bound min: 630 thanks to: 2
+Bound min: 630 thanks to: 1
+Bound min: 631 thanks to: 2
+Bound min: 631 thanks to: 1
+Bound min: 632 thanks to: 2
+Bound min: 632 thanks to: 1
+Bound min: 633 thanks to: 2
+Bound min: 633 thanks to: 1
+Bound min: 634 thanks to: 2
+Bound min: 634 thanks to: 1
+Bound min: 635 thanks to: 2
+Bound min: 635 thanks to: 1
+Bound min: 636 thanks to: 2
+Bound min: 636 thanks to: 1
+Bound min: 637 thanks to: 2
+Bound min: 637 thanks to: 1
+Bound min: 638 thanks to: 2
+Bound min: 638 thanks to: 1
+Bound min: 639 thanks to: 2
+Bound min: 639 thanks to: 1
+Bound min: 640 thanks to: 2
+Bound min: 640 thanks to: 1
+Bound min: 641 thanks to: 2
+Bound min: 641 thanks to: 1
+Bound min: 642 thanks to: 2
+Bound min: 642 thanks to: 1
+Bound min: 643 thanks to: 2
+Bound min: 643 thanks to: 1
+Bound min: 644 thanks to: 2
+Bound min: 644 thanks to: 1
+Bound min: 645 thanks to: 2
+Bound min: 645 thanks to: 1
+Bound min: 646 thanks to: 2
+Bound min: 646 thanks to: 1
+Bound min: 647 thanks to: 2
+Bound min: 647 thanks to: 1
+Bound min: 648 thanks to: 2
+Bound min: 648 thanks to: 1
+
+
+
+------------------------------------
+Bound minimal contacts: 648
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+-------------
+ SWAP PHASE 
+-------------
+
+
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 7677 rows, 228901 columns and 458034 nonzeros
+Model fingerprint: 0x5ffdb6de
+Variable types: 7444 continuous, 221457 integer (221457 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+02]
+  Bounds range     [1e+00, 4e+03]
+  RHS range        [1e+00, 4e+03]
+Presolve removed 1214 rows and 2022 columns
+Presolve time: 1.19s
+Presolved: 6463 rows, 226879 columns, 453321 nonzeros
+Variable types: 924 continuous, 225955 integer (225955 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 2.742500e+05, 17221 iterations, 2.43 seconds (2.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    274250.00000 274250.000  0.00%     -    4s
+
+Explored 1 nodes (17221 simplex iterations) in 4.26 seconds (3.45 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 274250 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.742500000000e+05, best bound 2.742500000000e+05, gap 0.0000%
+MCNFP Time: 4
+
+
+---------------------------
+SWAP PHASE 
+Iter.	 Obj
+---------------------------
+Objective before improvement phase: 5053
+1	5020
+2	4984
+3	4945
+4	4935
+5	4890
+6	4871
+7	4823
+8	4812
+9	4771
+10	4746
+11	4726
+12	4700
+13	4684
+14	4666
+15	4655
+16	4648
+17	4625
+18	4608
+19	4568
+20	4555
+21	4537
+22	4508
+23	4490
+24	4477
+25	4470
+26	4413
+27	4402
+28	4368
+29	4367
+30	4357
+31	4356
+32	4349
+33	4347
+34	4339
+35	4329
+36	4321
+37	4296
+38	4282
+39	4280
+40	4270
+41	4261
+42	4244
+43	4210
+44	4205
+45	4200
+46	4195
+47	4191
+48	4183
+49	4174
+50	4157
+51	4150
+52	4148
+53	4141
+54	4128
+55	4120
+56	4106
+57	4096
+58	4088
+59	4082
+60	4079
+61	4071
+62	4067
+63	4051
+64	4046
+65	4043
+66	4039
+67	4037
+68	4031
+69	4024
+70	4020
+71	4018
+72	4001
+73	3990
+74	3981
+75	3979
+76	3976
+77	3972
+78	3972
+79	3971
+80	3961
+81	3956
+82	3947
+83	3943
+84	3940
+85	3938
+86	3933
+87	3909
+88	3895
+89	3891
+90	3889
+91	3889
+92	3883
+93	3880
+94	3871
+95	3868
+96	3867
+97	3851
+98	3851
+99	3851
+100	3845
+101	3843
+102	3840
+103	3825
+104	3823
+105	3823
+106	3819
+107	3819
+108	3812
+109	3809
+110	3803
+111	3788
+112	3786
+113	3783
+114	3780
+115	3775
+116	3775
+117	3775
+118	3775
+119	3771
+120	3765
+121	3765
+122	3751
+123	3744
+124	3733
+125	3732
+126	3726
+127	3725
+128	3723
+129	3722
+130	3720
+131	3719
+132	3716
+133	3702
+134	3698
+135	3698
+136	3690
+137	3690
+138	3681
+139	3667
+140	3662
+141	3662
+142	3660
+143	3657
+144	3650
+145	3650
+146	3643
+147	3642
+148	3631
+149	3622
+150	3619
+151	3617
+152	3617
+153	3614
+154	3612
+155	3609
+156	3609
+157	3599
+158	3598
+159	3598
+160	3597
+161	3594
+162	3591
+163	3590
+164	3586
+165	3583
+166	3583
+167	3583
+168	3577
+169	3571
+170	3570
+171	3570
+172	3570
+173	3565
+174	3562
+175	3559
+176	3558
+177	3552
+178	3546
+179	3545
+180	3536
+181	3534
+182	3529
+183	3529
+184	3528
+185	3523
+186	3520
+187	3520
+188	3505
+189	3502
+190	3502
+191	3501
+192	3499
+193	3498
+194	3496
+195	3496
+196	3493
+197	3491
+198	3489
+199	3489
+200	3486
+201	3486
+202	3480
+203	3479
+204	3474
+205	3471
+206	3468
+207	3462
+208	3460
+209	3459
+210	3459
+211	3459
+212	3459
+213	3458
+214	3455
+215	3455
+216	3452
+217	3450
+218	3447
+219	3444
+220	3440
+221	3438
+222	3433
+223	3433
+224	3433
+225	3432
+226	3430
+227	3427
+228	3424
+229	3423
+230	3420
+231	3419
+232	3417
+233	3417
+234	3416
+235	3416
+236	3414
+237	3414
+238	3407
+239	3407
+240	3401
+241	3401
+242	3397
+243	3395
+244	3395
+245	3391
+246	3387
+247	3385
+248	3383
+249	3382
+250	3382
+251	3375
+252	3375
+253	3369
+254	3368
+255	3368
+256	3368
+257	3367
+258	3367
+259	3367
+260	3366
+261	3366
+262	3366
+263	3364
+264	3364
+265	3363
+266	3362
+267	3362
+268	3357
+269	3355
+270	3351
+271	3351
+272	3351
+273	3349
+274	3346
+275	3345
+276	3342
+277	3342
+278	3337
+279	3337
+280	3336
+281	3336
+282	3334
+283	3333
+284	3333
+285	3333
+286	3329
+287	3328
+288	3326
+289	3324
+290	3323
+291	3321
+292	3320
+293	3319
+294	3318
+295	3317
+296	3315
+297	3315
+298	3313
+299	3313
+300	3313
+301	3312
+302	3307
+303	3306
+304	3304
+305	3304
+306	3304
+307	3302
+308	3301
+309	3300
+310	3296
+311	3295
+312	3294
+313	3291
+314	3291
+315	3290
+316	3288
+317	3287
+318	3285
+319	3283
+320	3281
+321	3281
+322	3281
+323	3279
+324	3278
+325	3276
+326	3275
+327	3273
+328	3273
+329	3270
+330	3270
+331	3269
+332	3267
+333	3267
+334	3266
+335	3264
+336	3263
+337	3263
+338	3261
+339	3257
+340	3257
+341	3257
+342	3256
+343	3252
+344	3249
+345	3246
+346	3246
+347	3244
+348	3240
+349	3239
+350	3239
+351	3238
+352	3238
+353	3238
+354	3237
+355	3235
+356	3234
+357	3230
+358	3230
+359	3230
+360	3229
+361	3229
+362	3227
+363	3227
+364	3227
+365	3224
+366	3222
+367	3220
+368	3219
+369	3217
+370	3216
+371	3213
+372	3213
+373	3212
+374	3210
+375	3207
+376	3206
+377	3206
+378	3205
+379	3203
+380	3203
+381	3203
+382	3203
+383	3202
+384	3201
+385	3199
+386	3198
+387	3197
+388	3196
+389	3190
+390	3190
+391	3188
+392	3188
+393	3188
+394	3187
+395	3186
+396	3183
+397	3182
+398	3181
+399	3179
+400	3178
+401	3177
+402	3177
+403	3176
+404	3176
+405	3173
+406	3173
+407	3172
+408	3172
+409	3172
+410	3170
+411	3170
+412	3167
+413	3164
+414	3163
+415	3162
+416	3160
+417	3160
+418	3159
+419	3159
+420	3157
+421	3157
+422	3156
+423	3156
+424	3155
+425	3155
+426	3154
+427	3154
+428	3154
+429	3154
+430	3153
+431	3153
+432	3152
+433	3152
+434	3151
+435	3151
+436	3149
+437	3149
+438	3146
+439	3146
+440	3146
+441	3144
+442	3144
+443	3144
+444	3144
+445	3143
+446	3143
+447	3142
+448	3142
+449	3141
+450	3141
+451	3140
+452	3137
+453	3135
+454	3135
+455	3135
+456	3132
+457	3130
+458	3130
+459	3129
+460	3129
+461	3129
+462	3129
+463	3128
+464	3126
+465	3126
+466	3124
+467	3123
+468	3122
+469	3122
+470	3121
+471	3120
+472	3120
+473	3119
+474	3118
+475	3116
+476	3115
+477	3115
+478	3114
+479	3114
+480	3113
+481	3112
+482	3111
+483	3111
+484	3111
+485	3108
+486	3108
+487	3108
+488	3108
+489	3107
+490	3107
+491	3107
+492	3107
+493	3105
+494	3104
+495	3102
+496	3099
+497	3095
+498	3094
+499	3094
+500	3093
+501	3093
+502	3092
+503	3092
+504	3091
+505	3091
+506	3089
+507	3088
+508	3087
+509	3086
+510	3083
+511	3083
+512	3083
+513	3082
+514	3081
+515	3080
+516	3080
+517	3077
+518	3077
+519	3076
+520	3075
+521	3073
+522	3071
+523	3070
+524	3070
+525	3070
+526	3070
+527	3068
+528	3067
+529	3066
+530	3064
+531	3063
+532	3062
+533	3057
+534	3056
+535	3055
+536	3055
+537	3055
+538	3054
+539	3050
+540	3050
+541	3050
+542	3050
+543	3049
+544	3049
+545	3048
+546	3048
+547	3048
+548	3047
+549	3044
+550	3043
+551	3043
+552	3043
+553	3041
+554	3040
+555	3040
+556	3040
+557	3034
+558	3034
+559	3034
+560	3034
+561	3034
+562	3034
+563	3034
+564	3034
+565	3034
+566	3034
+567	3034
+568	3034
+569	3034
+570	3034
+571	3033
+572	3032
+573	3031
+574	3031
+575	3031
+576	3031
+577	3031
+578	3031
+579	3031
+580	3031
+581	3031
+582	3031
+583	3031
+584	3031
+585	3031
+586	3027
+587	3027
+588	3026
+589	3026
+590	3026
+591	3024
+592	3023
+593	3023
+594	3023
+595	3023
+596	3023
+597	3023
+598	3022
+599	3022
+600	3022
+601	3022
+602	3022
+603	3022
+604	3022
+605	3022
+606	3021
+607	3021
+608	3020
+609	3019
+610	3019
+611	3019
+612	3019
+613	3019
+614	3019
+615	3018
+616	3017
+617	3017
+618	3017
+619	3017
+620	3016
+621	3016
+622	3012
+623	3012
+624	3011
+625	3011
+626	3011
+627	3010
+628	3010
+629	3010
+630	3009
+631	3007
+632	3006
+633	3006
+634	3005
+635	3005
+636	3005
+637	3005
+638	3005
+639	3005
+640	3005
+641	3005
+642	3005
+643	3004
+644	3003
+645	3003
+646	3003
+647	3003
+648	3002
+649	3000
+650	2999
+651	2998
+652	2998
+653	2998
+654	2998
+655	2998
+656	2997
+657	2995
+658	2994
+659	2994
+660	2994
+661	2994
+662	2994
+663	2994
+664	2994
+665	2994
+666	2993
+667	2992
+668	2992
+669	2992
+670	2992
+671	2992
+672	2991
+673	2987
+674	2986
+675	2984
+676	2984
+677	2981
+678	2980
+679	2979
+680	2979
+681	2978
+682	2978
+683	2978
+684	2978
+685	2978
+686	2976
+687	2976
+688	2973
+689	2971
+690	2971
+691	2971
+692	2971
+693	2969
+694	2968
+695	2968
+696	2968
+697	2968
+698	2968
+699	2968
+700	2967
+701	2966
+702	2966
+703	2965
+704	2965
+705	2965
+706	2965
+707	2965
+708	2965
+709	2963
+710	2963
+711	2962
+712	2962
+713	2962
+714	2962
+715	2962
+716	2962
+717	2962
+718	2962
+719	2962
+720	2962
+721	2962
+722	2961
+723	2960
+724	2960
+725	2957
+726	2955
+727	2955
+728	2955
+729	2954
+730	2954
+731	2952
+732	2950
+733	2950
+734	2950
+735	2950
+736	2944
+737	2944
+738	2943
+739	2943
+740	2943
+741	2943
+742	2941
+743	2941
+744	2941
+745	2940
+746	2939
+747	2939
+748	2937
+749	2937
+750	2936
+751	2936
+752	2935
+753	2935
+754	2935
+755	2934
+756	2930
+757	2930
+758	2928
+759	2927
+760	2927
+761	2926
+762	2926
+763	2926
+764	2926
+765	2923
+766	2923
+767	2923
+768	2921
+769	2921
+770	2921
+771	2921
+772	2921
+773	2919
+774	2919
+775	2919
+776	2919
+777	2918
+778	2918
+779	2918
+780	2918
+781	2918
+782	2918
+783	2918
+784	2918
+785	2918
+786	2916
+787	2915
+788	2914
+789	2913
+790	2913
+791	2913
+792	2913
+793	2913
+794	2913
+795	2913
+796	2911
+797	2911
+798	2911
+799	2911
+800	2910
+801	2910
+802	2909
+803	2909
+804	2909
+805	2907
+806	2907
+807	2907
+808	2902
+809	2902
+810	2902
+811	2902
+812	2901
+813	2901
+814	2901
+815	2900
+816	2900
+817	2900
+818	2900
+819	2900
+820	2900
+821	2899
+822	2896
+823	2896
+824	2896
+825	2896
+826	2896
+827	2896
+828	2896
+829	2896
+830	2896
+831	2896
+832	2896
+833	2896
+834	2896
+835	2896
+836	2896
+837	2896
+838	2896
+839	2896
+840	2896
+841	2896
+842	2895
+843	2895
+844	2895
+845	2894
+846	2894
+847	2894
+848	2894
+849	2893
+850	2893
+851	2893
+852	2892
+853	2892
+854	2891
+855	2890
+856	2890
+857	2890
+858	2890
+859	2890
+860	2889
+861	2889
+862	2889
+863	2887
+864	2887
+865	2886
+866	2886
+867	2886
+868	2886
+869	2886
+870	2886
+871	2886
+872	2886
+873	2885
+874	2885
+875	2885
+876	2885
+877	2885
+878	2885
+879	2885
+880	2882
+881	2882
+882	2882
+883	2882
+884	2882
+885	2882
+886	2882
+887	2882
+888	2882
+889	2882
+890	2882
+891	2882
+892	2882
+893	2882
+894	2880
+895	2880
+896	2880
+897	2880
+898	2880
+899	2879
+900	2879
+901	2879
+902	2879
+903	2879
+904	2879
+905	2878
+906	2878
+907	2878
+908	2878
+909	2878
+910	2878
+911	2878
+912	2878
+913	2876
+914	2876
+915	2876
+916	2876
+917	2875
+918	2875
+919	2875
+920	2875
+921	2874
+922	2874
+923	2874
+924	2874
+925	2873
+926	2873
+927	2873
+928	2873
+929	2873
+930	2873
+931	2873
+932	2873
+933	2873
+934	2873
+935	2873
+936	2873
+937	2873
+938	2873
+939	2873
+940	2872
+941	2872
+942	2872
+943	2872
+944	2872
+945	2872
+946	2872
+947	2872
+948	2872
+949	2872
+950	2871
+951	2870
+952	2870
+953	2869
+954	2868
+955	2868
+956	2868
+957	2868
+958	2868
+959	2868
+960	2868
+961	2866
+962	2866
+963	2866
+964	2865
+965	2864
+966	2864
+967	2864
+968	2864
+969	2864
+970	2864
+971	2864
+972	2864
+973	2864
+974	2864
+975	2863
+976	2863
+977	2863
+978	2863
+979	2863
+980	2863
+981	2863
+982	2862
+983	2859
+984	2859
+985	2859
+986	2859
+987	2858
+988	2858
+989	2858
+990	2858
+991	2858
+992	2856
+993	2856
+994	2856
+995	2856
+996	2856
+997	2856
+998	2856
+999	2856
+1000	2856
+1001	2856
+1002	2855
+1003	2855
+1004	2855
+1005	2855
+1006	2855
+1007	2855
+1008	2855
+1009	2855
+1010	2855
+1011	2855
+1012	2855
+1013	2855
+1014	2855
+1015	2855
+1016	2854
+1017	2854
+1018	2854
+1019	2854
+1020	2854
+1021	2854
+1022	2853
+1023	2853
+1024	2853
+1025	2853
+1026	2853
+1027	2852
+1028	2852
+1029	2852
+1030	2852
+1031	2852
+1032	2852
+1033	2851
+1034	2851
+1035	2850
+1036	2850
+1037	2850
+1038	2849
+1039	2848
+1040	2848
+1041	2848
+1042	2848
+1043	2848
+1044	2848
+1045	2848
+1046	2848
+1047	2848
+1048	2848
+1049	2848
+1050	2848
+1051	2848
+1052	2848
+1053	2848
+1054	2848
+1055	2848
+1056	2848
+1057	2848
+1058	2848
+1059	2848
+1060	2848
+1061	2848
+1062	2848
+1063	2848
+1064	2848
+1065	2848
+1066	2848
+1067	2848
+1068	2848
+1069	2848
+1070	2848
+1071	2848
+1072	2848
+1073	2848
+1074	2848
+1075	2848
+1076	2848
+1077	2848
+1078	2848
+1079	2848
+1080	2848
+1081	2848
+1082	2848
+1083	2848
+1084	2848
+1085	2848
+1086	2848
+1087	2848
+1088	2848
+1089	2848
+
+
+Objective after improvement phase: 2848
+Swap Time: 615
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 224785
+C_ij cons done
+		
+Model constructed time: 698
+		
+
+
+-----------------------------------------------------------
+Fix-and-optimize
+Time (s.)	Obj		Oper		Size
+-----------------------------------------------------------
+734		2848		Slots		0.01
+Objective: 2848
+Bound: -1e+100
+Total Time: 734

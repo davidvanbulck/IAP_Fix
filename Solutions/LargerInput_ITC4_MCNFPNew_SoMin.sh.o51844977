@@ -1,0 +1,687 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 105
+Slot 1 has bound 29
+Slot 2 has bound 139
+Slot 3 has bound 42
+Slot 4 has bound 33
+Slot 5 has bound 20
+Slot 6 has bound 68
+Slot 7 has bound 100
+Slot 8 has bound 134
+Slot 9 has bound 142
+Slot 10 has bound 83
+Slot 11 has bound 88
+Slot 12 has bound 117
+Slot 13 has bound 7
+Slot 14 has bound 122
+Slot 15 has bound 22
+Slot 16 has bound 61
+Slot 17 has bound 6
+Slot 18 has bound 15
+Slot 19 has bound 41
+Slot 20 has bound 3
+Slot 9 chosen
+New bound: 142
+Slot 0 has bound 45
+Slot 1 has bound 3
+Slot 2 has bound 67
+Slot 3 has bound 8
+Slot 4 has bound 1
+Slot 5 has bound 0
+Slot 6 has bound 15
+Slot 7 has bound 30
+Slot 8 has bound 63
+Slot 10 has bound 31
+Slot 11 has bound 37
+Slot 12 has bound 57
+Slot 13 has bound 0
+Slot 14 has bound 66
+Slot 15 has bound 0
+Slot 16 has bound 15
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 3
+Slot 20 has bound 0
+Slot 2 chosen
+New bound: 209
+Slot 0 has bound 14
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 3
+Slot 7 has bound 5
+Slot 8 has bound 12
+Slot 10 has bound 7
+Slot 11 has bound 7
+Slot 12 has bound 22
+Slot 13 has bound 0
+Slot 14 has bound 25
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 14 chosen
+New bound: 234
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 3
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 12 chosen
+New bound: 237
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 0 chosen
+New bound: 237
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 1 chosen
+New bound: 237
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 3 chosen
+New bound: 237
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 4 chosen
+New bound: 237
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 5 chosen
+New bound: 237
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 6 chosen
+New bound: 237
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 7 chosen
+New bound: 237
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 8 chosen
+New bound: 237
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 10 chosen
+New bound: 237
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 11 chosen
+New bound: 237
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 13 chosen
+New bound: 237
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 15 chosen
+New bound: 237
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 16 chosen
+New bound: 237
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 17 chosen
+New bound: 237
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 18 chosen
+New bound: 237
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 19 chosen
+New bound: 237
+Slot 20 has bound 0
+Slot 20 chosen
+New bound: 237
+All slots considered. Have a look at total inv needed...
+Bound min: 237 thanks to: 1
+Bound min: 238 thanks to: 2
+Bound min: 238 thanks to: 1
+Bound min: 239 thanks to: 2
+Bound min: 239 thanks to: 1
+Bound min: 240 thanks to: 2
+Bound min: 240 thanks to: 1
+Bound min: 241 thanks to: 2
+Bound min: 241 thanks to: 1
+Bound min: 242 thanks to: 2
+Bound min: 242 thanks to: 1
+Bound min: 243 thanks to: 2
+Bound min: 243 thanks to: 1
+Bound min: 244 thanks to: 2
+Bound min: 244 thanks to: 1
+Bound min: 245 thanks to: 2
+Bound min: 245 thanks to: 1
+Bound min: 246 thanks to: 2
+Bound min: 246 thanks to: 1
+Bound min: 247 thanks to: 2
+Bound min: 247 thanks to: 1
+Bound min: 248 thanks to: 2
+Bound min: 248 thanks to: 1
+Bound min: 249 thanks to: 2
+Bound min: 249 thanks to: 1
+Bound min: 250 thanks to: 2
+Bound min: 250 thanks to: 1
+Bound min: 251 thanks to: 2
+Bound min: 251 thanks to: 1
+Bound min: 252 thanks to: 2
+Bound min: 252 thanks to: 1
+Bound min: 253 thanks to: 2
+Bound min: 253 thanks to: 1
+Bound min: 254 thanks to: 2
+Bound min: 254 thanks to: 1
+Bound min: 255 thanks to: 2
+Bound min: 255 thanks to: 1
+Bound min: 256 thanks to: 2
+Bound min: 256 thanks to: 1
+Bound min: 257 thanks to: 2
+Bound min: 257 thanks to: 1
+Bound min: 258 thanks to: 2
+Bound min: 258 thanks to: 1
+Bound min: 259 thanks to: 2
+Bound min: 259 thanks to: 1
+Bound min: 260 thanks to: 2
+Bound min: 260 thanks to: 1
+Bound min: 261 thanks to: 2
+Bound min: 261 thanks to: 1
+Bound min: 262 thanks to: 2
+Bound min: 262 thanks to: 1
+Bound min: 263 thanks to: 2
+Bound min: 263 thanks to: 1
+Bound min: 264 thanks to: 2
+Bound min: 264 thanks to: 1
+Bound min: 265 thanks to: 2
+Bound min: 265 thanks to: 1
+Bound min: 266 thanks to: 2
+Bound min: 266 thanks to: 1
+Bound min: 267 thanks to: 2
+Bound min: 267 thanks to: 1
+Bound min: 268 thanks to: 2
+Bound min: 268 thanks to: 1
+Bound min: 269 thanks to: 2
+Bound min: 269 thanks to: 1
+Bound min: 270 thanks to: 2
+Bound min: 270 thanks to: 1
+Bound min: 271 thanks to: 2
+Bound min: 271 thanks to: 1
+Bound min: 272 thanks to: 2
+Bound min: 272 thanks to: 1
+Bound min: 273 thanks to: 2
+Bound min: 273 thanks to: 1
+Bound min: 274 thanks to: 2
+Bound min: 274 thanks to: 1
+Bound min: 275 thanks to: 2
+Bound min: 275 thanks to: 1
+Bound min: 276 thanks to: 2
+Bound min: 276 thanks to: 1
+Bound min: 277 thanks to: 2
+Bound min: 277 thanks to: 1
+Bound min: 278 thanks to: 2
+Bound min: 278 thanks to: 1
+Bound min: 279 thanks to: 2
+Bound min: 279 thanks to: 1
+Bound min: 280 thanks to: 2
+Bound min: 280 thanks to: 1
+Bound min: 281 thanks to: 2
+Bound min: 281 thanks to: 1
+Bound min: 282 thanks to: 2
+Bound min: 282 thanks to: 1
+Bound min: 283 thanks to: 2
+Bound min: 283 thanks to: 1
+Bound min: 284 thanks to: 2
+Bound min: 284 thanks to: 1
+Bound min: 285 thanks to: 2
+Bound min: 285 thanks to: 1
+Bound min: 286 thanks to: 2
+Bound min: 286 thanks to: 1
+Bound min: 287 thanks to: 2
+Bound min: 287 thanks to: 1
+Bound min: 288 thanks to: 2
+Bound min: 288 thanks to: 1
+Bound min: 290 thanks to: 3
+Bound min: 291 thanks to: 2
+Bound min: 291 thanks to: 1
+Bound min: 293 thanks to: 3
+Bound min: 294 thanks to: 2
+Bound min: 294 thanks to: 1
+Bound min: 296 thanks to: 3
+Bound min: 297 thanks to: 2
+Bound min: 297 thanks to: 1
+Bound min: 299 thanks to: 3
+Bound min: 300 thanks to: 2
+Bound min: 300 thanks to: 1
+Bound min: 302 thanks to: 3
+Bound min: 303 thanks to: 2
+Bound min: 303 thanks to: 1
+Bound min: 305 thanks to: 3
+Bound min: 306 thanks to: 2
+Bound min: 306 thanks to: 1
+Bound min: 308 thanks to: 3
+Bound min: 309 thanks to: 2
+Bound min: 309 thanks to: 1
+Bound min: 311 thanks to: 3
+Bound min: 312 thanks to: 2
+Bound min: 312 thanks to: 1
+Bound min: 314 thanks to: 3
+Bound min: 315 thanks to: 2
+Bound min: 315 thanks to: 1
+Bound min: 317 thanks to: 3
+Bound min: 318 thanks to: 2
+Bound min: 318 thanks to: 1
+Bound min: 320 thanks to: 3
+Bound min: 321 thanks to: 2
+Bound min: 321 thanks to: 1
+Bound min: 323 thanks to: 3
+Bound min: 324 thanks to: 2
+Bound min: 324 thanks to: 1
+Bound min: 326 thanks to: 3
+Bound min: 327 thanks to: 2
+Bound min: 327 thanks to: 1
+Bound min: 329 thanks to: 3
+Bound min: 330 thanks to: 2
+Bound min: 330 thanks to: 1
+Bound min: 332 thanks to: 3
+Bound min: 333 thanks to: 2
+Bound min: 333 thanks to: 1
+Bound min: 335 thanks to: 3
+Bound min: 336 thanks to: 2
+
+
+
+------------------------------------
+Bound minimal contacts: 336
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 2768 rows, 31096 columns and 62465 nonzeros
+Model fingerprint: 0xa19a8e47
+Variable types: 2494 continuous, 28602 integer (28602 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+Presolve removed 519 rows and 722 columns
+Presolve time: 0.10s
+Presolved: 2249 rows, 30374 columns, 60748 nonzeros
+Variable types: 0 continuous, 30374 integer (30374 binary)
+
+Root relaxation: objective 0.000000e+00, 3883 iterations, 0.08 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0       0.0000000    0.00000  0.00%     -    0s
+
+Explored 1 nodes (3883 simplex iterations) in 0.24 seconds (0.24 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+
+Warm start: 1368
+
+
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 68265
+C_ij cons done
+		
+Model constructed time: 5
+		
+
+
+-------------
+ OPTIMIZE IP 
+-------------
+
+
+Optimize
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 1551422 rows, 99361 columns and 4708427 nonzeros
+Model fingerprint: 0xf9243e6a
+Variable types: 2494 continuous, 96867 integer (96867 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+
+MIP start from previous solve produced solution with objective 1368 (0.84s)
+Loaded MIP start from previous solve with objective 1368
+
+Presolve removed 20941 rows and 13873 columns (presolve time = 5s)...
+Presolve removed 20941 rows and 13873 columns (presolve time = 10s)...
+Presolve removed 20941 rows and 13873 columns
+Presolve time: 14.09s
+Presolved: 1530481 rows, 85488 columns, 4645444 nonzeros
+Variable types: 0 continuous, 85488 integer (85488 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.73s
+
+Barrier statistics:
+ Dense cols : 33
+ Free vars  : 1724
+ AA' NZ     : 2.329e+05
+ Factor NZ  : 1.464e+06 (roughly 60 MB of memory)
+ Factor Ops : 6.976e+08 (less than 1 second per iteration)
+ Threads    : 4
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -2.12042296e+05 -0.00000000e+00  1.59e+01 4.70e+01  1.20e+01    21s
+   1  -1.35021682e+05  1.33581138e+04  9.60e-01 2.17e+01  4.52e+00    21s
+
+Barrier performed 1 iterations in 20.76 seconds (17.93 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.43s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    3701   -0.0000000e+00   0.000000e+00   0.000000e+00     21s
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    3701    0.0000000e+00   0.000000e+00   0.000000e+00     21s
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root crossover log...
+
+       1 DPushes remaining with DInf 0.0000000e+00                21s
+
+    5152 PPushes remaining with PInf 0.0000000e+00                22s
+       0 PPushes remaining with PInf 0.0000000e+00                23s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 0.0000000e+00     23s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    8856    0.0000000e+00   0.000000e+00   0.000000e+00     23s
+
+Root relaxation: objective 0.000000e+00, 8856 iterations, 6.76 seconds (6.13 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0 3039 1368.00000    0.00000   100%     -   66s
+     0     0    0.00000    0 2966 1368.00000    0.00000   100%     -  265s
+H    0     0                    1367.0000000    0.00000   100%     -  270s
+     0     0    0.00000    0 2816 1367.00000    0.00000   100%     -  415s
+     0     0    0.00000    0 3509 1367.00000    0.00000   100%     -  962s
+H    0     0                    1366.0000000    0.00000   100%     -  965s
+     0     0    0.00000    0 2984 1366.00000    0.00000   100%     - 1089s
+     0     0    0.00000    0 3567 1366.00000    0.00000   100%     - 1395s
+     0     0    0.00000    0 2951 1366.00000    0.00000   100%     - 1569s
+     0     0    0.00000    0 3548 1366.00000    0.00000   100%     - 1914s
+     0     0    0.00000    0 3548 1366.00000    0.00000   100%     - 1961s
+     0     2    0.50000    0 3548 1366.00000    0.50000   100%     - 2298s
+     1     4    0.50000    1 3482 1366.00000    0.50000   100% 11533 2690s
+     3     6    4.00000    2 2819 1366.00000    0.50000   100% 20373 3098s
+     5    11    9.00000    3 2684 1366.00000    0.50000   100% 21053 3463s
+    10    15    4.00000    3 2604 1366.00000    0.50000   100% 22288 3833s
+    14    45    4.00000    4 2637 1366.00000    0.50000   100% 25840 3884s
+H   44    66                    1365.0000000    0.50000   100%  8845 3914s
+    65    83    4.00000   14 2618 1365.00000    0.50000   100%  6252 4160s
+    82   110    4.00000   19 2639 1365.00000    0.50000   100%  5073 4181s
+H  109   116                    1361.0000000    0.50000   100%  3920 4229s
+   115   141    4.00000   25 2611 1361.00000    0.50000   100%  3733 4246s
+   140   158    4.00000   30 2604 1361.00000    0.50000   100%  3147 4272s
+H  141   158                    1360.0000000    0.50000   100%  3125 4272s
+H  147   158                    1358.0000000    0.50000   100%  3016 4272s
+   157   175    4.00000   34 2601 1358.00000    0.50000   100%  2852 4295s
+   174   194    4.00000   38 2611 1358.00000    0.50000   100%  2626 4322s
+   193   199    4.00000   41 2604 1358.00000    0.50000   100%  2408 4351s
+H  195   199                    1357.0000000    0.50000   100%  2386 4351s
+   198   218    4.00000   42 2604 1357.00000    0.50000   100%  2353 4883s
+   217   240    4.00000   47 2606 1357.00000    0.50000   100%  2178 4959s
+H  239   250                    1356.0000000    0.50000   100%  2023 5090s
+H  241   250                    1355.0000000    0.50000   100%  2011 5090s
+   249   274    7.00000   53 2601 1355.00000    0.50000   100%  1976 5127s
+   273   293    4.00000   56 2604 1355.00000    0.50000   100%  1840 5167s
+H  281   293                    1349.0000000    0.50000   100%  1808 5167s
+   292   320    4.00000   59 2598 1349.00000    0.50000   100%  1757 5205s
+   319   337    4.00000   61 2600 1349.00000    0.50000   100%  1647 5250s
+H  323   337                    1348.0000000    0.50000   100%  1630 5250s
+H  333   337                    1347.0000000    0.50000   100%  1600 5250s
+   336   360    4.75000   65 2601 1347.00000    0.50000   100%  1592 5291s
+   359   385   10.00000   67 2588 1347.00000    0.50000   100%  1529 5334s
+   384   415   10.00000   71 2571 1347.00000    0.50000   100%  1456 5385s
+H  414   438                    1344.0000000    0.50000   100%  1385 5431s
+   437   463   10.00000   83 2592 1344.00000    0.50000   100%  1336 5482s
+   462   487   10.00000   94 2575 1344.00000    0.50000   100%  1291 5532s
+H  474   487                    1343.0000000    0.50000   100%  1271 5532s
+   486   511   10.00000  101 2580 1343.00000    0.50000   100%  1255 5584s
+H  510   529                    1342.0000000    0.50000   100%  1225 5632s
+   528   563   10.00000  115 2568 1342.00000    0.50000   100%  1210 5681s
+   562   592   10.00000  121 2560 1342.00000    0.50000   100%  1169 5721s
+H  585   592                    1341.0000000    0.50000   100%  1149 5721s
+   591   635   10.00000  129 2546 1341.00000    0.50000   100%  1145 5761s
+   634   662   10.00000  135 2547 1341.00000    0.50000   100%  1112 5825s
+H  654   662                    1340.0000000    0.50000   100%  1100 5825s
+   661   703   10.00000  143 2546 1340.00000    0.50000   100%  1103 5900s
+   702   729   12.00000  152 2553 1340.00000    0.50000   100%  1072 5976s
+   728   776   10.00000  158 2541 1340.00000    0.50000   100%  1062 6058s
+   775   826   10.00000  170 2541 1340.00000    0.50000   100%  1027 6130s
+H  800   826                    1339.0000000    0.50000   100%  1013 6130s
+H  816   826                    1337.0000000    0.50000   100%  1004 6130s
+   825   862   10.00000  183 2536 1337.00000    0.50000   100%   998 6218s
+   861   894   10.00000  196 2533 1337.00000    0.50000   100%   978 6308s
+H  874   894                    1336.0000000    0.50000   100%   969 6308s
+H  889   894                    1335.0000000    0.50000   100%   965 6308s
+   893   914   10.00000  209 2531 1335.00000    0.50000   100%   969 6409s
+   913   929   12.00000  183 2483 1335.00000    0.50000   100%   967 6515s
+   928   941   13.00000  193 2483 1335.00000    0.50000   100%   960 6625s
+   940   960   14.00000  211 2539 1335.00000    0.50000   100%   952 6726s
+   959   968   17.00000  200 2479 1335.00000    0.50000   100%   946 6844s
+   967   985   19.00000   62 2716 1335.00000    0.50000   100%   944 6948s
+   984  1024   17.00000  221 2542 1335.00000    0.50000   100%   937 7021s
+  1023  1088   17.00000  226 2538 1335.00000    0.50000   100%   936 7119s
+H 1038  1088                    1333.0000000    0.50000   100%   934 7119s
+  1087  1117   17.00000  234 2536 1333.00000    0.50000   100%   911 7200s
+
+Cutting planes:
+  MIR: 131
+  Zero half: 967
+  RLT: 5201
+  BQP: 3227
+
+Explored 1116 nodes (1274108 simplex iterations) in 7200.15 seconds (7822.69 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 10: 1333 1335 1336 ... 1344
+
+Time limit reached
+Best objective 1.333000000000e+03, best bound 1.000000000000e+00, gap 99.9250%
+Objective: 1333
+Bound: 1
+Total Time: 7205

@@ -1,0 +1,1984 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 9
+Slot 1 has bound 4
+Slot 2 has bound 2
+Slot 3 has bound 8
+Slot 4 has bound 10
+Slot 5 has bound 2
+Slot 6 has bound 4
+Slot 7 has bound 5
+Slot 8 has bound 3
+Slot 9 has bound 3
+Slot 10 has bound 5
+Slot 11 has bound 1
+Slot 12 has bound 5
+Slot 13 has bound 5
+Slot 14 has bound 2
+Slot 15 has bound 1
+Slot 16 has bound 4
+Slot 17 has bound 0
+Slot 18 has bound 6
+Slot 19 has bound 5
+Slot 20 has bound 0
+Slot 21 has bound 4
+Slot 22 has bound 1
+Slot 23 has bound 3
+Slot 24 has bound 3
+Slot 25 has bound 4
+Slot 26 has bound 1
+Slot 27 has bound 1
+Slot 28 has bound 6
+Slot 29 has bound 2
+Slot 30 has bound 5
+Slot 31 has bound 2
+Slot 32 has bound 6
+Slot 33 has bound 6
+Slot 34 has bound 5
+Slot 35 has bound 0
+Slot 36 has bound 70
+Slot 37 has bound 70
+Slot 38 has bound 67
+Slot 39 has bound 72
+Slot 40 has bound 71
+Slot 41 has bound 69
+Slot 42 has bound 70
+Slot 43 has bound 72
+Slot 44 has bound 67
+Slot 45 has bound 69
+Slot 46 has bound 66
+Slot 47 has bound 67
+Slot 48 has bound 70
+Slot 49 has bound 67
+Slot 50 has bound 66
+Slot 51 has bound 6
+Slot 52 has bound 6
+Slot 39 chosen
+New bound: 72
+Slot 0 has bound 7
+Slot 1 has bound 3
+Slot 2 has bound 0
+Slot 3 has bound 6
+Slot 4 has bound 6
+Slot 5 has bound 1
+Slot 6 has bound 1
+Slot 7 has bound 2
+Slot 8 has bound 2
+Slot 9 has bound 1
+Slot 10 has bound 2
+Slot 11 has bound 1
+Slot 12 has bound 1
+Slot 13 has bound 4
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 4
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 2
+Slot 20 has bound 0
+Slot 21 has bound 3
+Slot 22 has bound 0
+Slot 23 has bound 2
+Slot 24 has bound 1
+Slot 25 has bound 1
+Slot 26 has bound 1
+Slot 27 has bound 0
+Slot 28 has bound 1
+Slot 29 has bound 1
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 2
+Slot 33 has bound 4
+Slot 34 has bound 4
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 12
+Slot 40 has bound 0
+Slot 41 has bound 14
+Slot 42 has bound 0
+Slot 43 has bound 2
+Slot 44 has bound 57
+Slot 45 has bound 2
+Slot 46 has bound 0
+Slot 47 has bound 46
+Slot 48 has bound 4
+Slot 49 has bound 12
+Slot 50 has bound 65
+Slot 51 has bound 0
+Slot 52 has bound 3
+Slot 50 chosen
+New bound: 137
+Slot 0 has bound 5
+Slot 1 has bound 1
+Slot 2 has bound 0
+Slot 3 has bound 4
+Slot 4 has bound 3
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 2
+Slot 8 has bound 2
+Slot 9 has bound 0
+Slot 10 has bound 1
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 2
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 3
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 2
+Slot 20 has bound 0
+Slot 21 has bound 3
+Slot 22 has bound 0
+Slot 23 has bound 1
+Slot 24 has bound 1
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 2
+Slot 33 has bound 3
+Slot 34 has bound 3
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 41 has bound 2
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 0 chosen
+New bound: 142
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 2
+Slot 33 has bound 3
+Slot 34 has bound 1
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 41 has bound 2
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 33 chosen
+New bound: 145
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 41 has bound 2
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 41 chosen
+New bound: 147
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 1 chosen
+New bound: 147
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 2 chosen
+New bound: 147
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 3 chosen
+New bound: 147
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 4 chosen
+New bound: 147
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 5 chosen
+New bound: 147
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 6 chosen
+New bound: 147
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 7 chosen
+New bound: 147
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 8 chosen
+New bound: 147
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 9 chosen
+New bound: 147
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 10 chosen
+New bound: 147
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 11 chosen
+New bound: 147
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 12 chosen
+New bound: 147
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 13 chosen
+New bound: 147
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 14 chosen
+New bound: 147
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 15 chosen
+New bound: 147
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 16 chosen
+New bound: 147
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 17 chosen
+New bound: 147
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 18 chosen
+New bound: 147
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 19 chosen
+New bound: 147
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 20 chosen
+New bound: 147
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 21 chosen
+New bound: 147
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 22 chosen
+New bound: 147
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 23 chosen
+New bound: 147
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 24 chosen
+New bound: 147
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 25 chosen
+New bound: 147
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 26 chosen
+New bound: 147
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 27 chosen
+New bound: 147
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 28 chosen
+New bound: 147
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 29 chosen
+New bound: 147
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 30 chosen
+New bound: 147
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 31 chosen
+New bound: 147
+Slot 32 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 32 chosen
+New bound: 147
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 34 chosen
+New bound: 147
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 35 chosen
+New bound: 147
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 36 chosen
+New bound: 147
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 37 chosen
+New bound: 147
+Slot 38 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 38 chosen
+New bound: 147
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 40 chosen
+New bound: 147
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 42 chosen
+New bound: 147
+Slot 43 has bound 0
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 43 chosen
+New bound: 147
+Slot 44 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 44 chosen
+New bound: 147
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 45 chosen
+New bound: 147
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 46 chosen
+New bound: 147
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 47 chosen
+New bound: 147
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 48 chosen
+New bound: 147
+Slot 49 has bound 0
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 49 chosen
+New bound: 147
+Slot 51 has bound 0
+Slot 52 has bound 0
+Slot 51 chosen
+New bound: 147
+Slot 52 has bound 0
+Slot 52 chosen
+New bound: 147
+All slots considered. Have a look at total inv needed...
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+Bound min: 147 thanks to: 1
+
+
+
+------------------------------------
+Bound minimal contacts: 147
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 3394 rows, 26332 columns and 53168 nonzeros
+Model fingerprint: 0x869d0d30
+Variable types: 2889 continuous, 23443 integer (23443 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 9e+02]
+  RHS range        [1e+00, 9e+02]
+Presolve removed 635 rows and 665 columns
+Presolve time: 0.08s
+Presolved: 2759 rows, 25667 columns, 51314 nonzeros
+Variable types: 40 continuous, 25627 integer (25627 binary)
+
+Root relaxation: objective 0.000000e+00, 6091 iterations, 0.25 seconds (0.32 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0       0.0000000    0.00000  0.00%     -    0s
+
+Explored 1 nodes (6091 simplex iterations) in 0.44 seconds (0.45 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+
+Warm start: 1128
+
+
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 27261
+C_ij cons done
+		
+Model constructed time: 2
+		
+
+
+-------------
+ OPTIMIZE IP 
+-------------
+
+
+Optimize
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 554016 rows, 53593 columns and 1705034 nonzeros
+Model fingerprint: 0xe78eefd2
+Variable types: 2889 continuous, 50704 integer (50704 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 9e+02]
+  RHS range        [1e+00, 9e+02]
+
+MIP start from previous solve produced solution with objective 1128 (0.29s)
+Loaded MIP start from previous solve with objective 1128
+
+Presolve removed 352651 rows and 9435 columns
+Presolve time: 2.61s
+Presolved: 201365 rows, 44158 columns, 647132 nonzeros
+Variable types: 40 continuous, 44118 integer (44118 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 1.73s
+Ordering time: 2.04s
+
+Barrier performed 0 iterations in 5.71 seconds (4.90 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 1.38s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root relaxation: objective 1.100000e+01, 11891 iterations, 2.60 seconds (1.10 work units)
+Total elapsed time = 10.33s (DegenMoves)
+Total elapsed time = 17.53s (DegenMoves)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   11.00000    0 1707 1128.00000   11.00000  99.0%     -   20s
+     0     0  105.89912    0 2547 1128.00000  105.89912  90.6%     -   32s
+     0     0  138.01922    0 3242 1128.00000  138.01922  87.8%     -   56s
+     0     0  142.31519    0 3318 1128.00000  142.31519  87.4%     -   73s
+     0     0  142.34826    0 3252 1128.00000  142.34826  87.4%     -   75s
+     0     0  142.43318    0 3103 1128.00000  142.43318  87.4%     -   77s
+     0     0  142.43318    0 3085 1128.00000  142.43318  87.4%     -   78s
+H    0     0                    1127.0000000  149.94114  86.7%     -  102s
+H    0     0                    1124.0000000  149.94114  86.7%     -  102s
+     0     0  149.94114    0 3070 1124.00000  149.94114  86.7%     -  102s
+     0     0  157.54791    0 3248 1124.00000  157.54791  86.0%     -  135s
+H    0     0                    1112.0000000  158.83074  85.7%     -  143s
+     0     0  158.83074    0 3459 1112.00000  158.83074  85.7%     -  144s
+     0     0  161.90941    0 3411 1112.00000  161.90941  85.4%     -  160s
+     0     0  162.88740    0 3465 1112.00000  162.88740  85.4%     -  172s
+     0     0  163.12179    0 3320 1112.00000  163.12179  85.3%     -  180s
+     0     0  163.14710    0 3337 1112.00000  163.14710  85.3%     -  184s
+     0     0  163.14937    0 3228 1112.00000  163.14937  85.3%     -  186s
+     0     0  169.88986    0 3546 1112.00000  169.88986  84.7%     -  245s
+H    0     0                    1109.0000000  169.89055  84.7%     -  246s
+H    0     0                    1107.0000000  169.89055  84.7%     -  246s
+H    0     0                    1104.0000000  199.89598  81.9%     -  359s
+     0     0  199.89598    0 3378 1104.00000  199.89598  81.9%     -  359s
+H    0     0                    1100.0000000  210.23658  80.9%     -  410s
+     0     0  210.23658    0 3259 1100.00000  210.23658  80.9%     -  410s
+     0     0  217.78195    0 3540 1100.00000  217.78195  80.2%     -  453s
+     0     0  220.00532    0 3619 1100.00000  220.00532  80.0%     -  483s
+     0     0  220.53363    0 3523 1100.00000  220.53363  80.0%     -  500s
+     0     0  220.64855    0 3613 1100.00000  220.64855  79.9%     -  507s
+     0     0  220.69418    0 3610 1100.00000  220.69418  79.9%     -  511s
+     0     0  220.72021    0 3623 1100.00000  220.72021  79.9%     -  516s
+H    0     0                    1099.0000000  220.72021  79.9%     -  523s
+H    0     0                    1093.0000000  220.72021  79.8%     -  523s
+     0     0  224.51172    0 3693 1093.00000  224.51172  79.5%     -  561s
+     0     0  231.20826    0 3768 1093.00000  231.20826  78.8%     -  627s
+H    0     0                    1089.0000000  234.05766  78.5%     -  688s
+     0     0  234.05766    0 3523 1089.00000  234.05766  78.5%     -  688s
+H    0     0                    1088.0000000  236.70403  78.2%     -  741s
+H    0     0                    1087.0000000  236.70403  78.2%     -  741s
+H    0     0                    1079.0000000  236.70403  78.1%     -  741s
+     0     0  236.70403    0 3651 1079.00000  236.70403  78.1%     -  741s
+H    0     0                    1077.0000000  237.71905  77.9%     -  768s
+     0     0  237.71905    0 3693 1077.00000  237.71905  77.9%     -  768s
+     0     0  238.23837    0 3737 1077.00000  238.23837  77.9%     -  793s
+     0     0  238.45635    0 3681 1077.00000  238.45635  77.9%     -  813s
+     0     0  238.73725    0 3742 1077.00000  238.73725  77.8%     -  821s
+     0     0  238.76588    0 3772 1077.00000  238.76588  77.8%     -  827s
+     0     0  240.05351    0 3927 1077.00000  240.05351  77.7%     -  867s
+H    0     0                    1075.0000000  241.94737  77.5%     -  929s
+     0     0  241.94737    0 3908 1075.00000  241.94737  77.5%     -  929s
+H    0     0                    1074.0000000  243.56105  77.3%     -  993s
+H    0     0                    1061.0000000  243.56105  77.0%     -  993s
+H    0     0                    1059.0000000  243.56105  77.0%     -  993s
+H    0     0                    1054.0000000  243.56105  76.9%     -  993s
+H    0     0                    1053.0000000  243.56105  76.9%     -  993s
+     0     0  243.56105    0 3662 1053.00000  243.56105  76.9%     -  993s
+H    0     0                    1052.0000000  244.17505  76.8%     - 1018s
+     0     0  244.17505    0 3769 1052.00000  244.17505  76.8%     - 1018s
+     0     0  244.35062    0 3730 1052.00000  244.35062  76.8%     - 1037s
+     0     0  244.43006    0 3790 1052.00000  244.43006  76.8%     - 1051s
+     0     0  244.47153    0 3818 1052.00000  244.47153  76.8%     - 1059s
+H    0     0                    1040.0000000  244.81908  76.5%     - 1089s
+     0     0  244.81908    0 4064 1040.00000  244.81908  76.5%     - 1089s
+H    0     0                    1039.0000000  246.15542  76.3%     - 1147s
+     0     0  246.15542    0 3637 1039.00000  246.15542  76.3%     - 1148s
+H    0     0                    1022.0000000  247.17416  75.8%     - 1192s
+     0     0  247.17416    0 4023 1022.00000  247.17416  75.8%     - 1192s
+     0     0  247.59296    0 3807 1022.00000  247.59296  75.8%     - 1228s
+     0     0  247.75355    0 3903 1022.00000  247.75355  75.8%     - 1245s
+     0     0  247.84092    0 3908 1022.00000  247.84092  75.7%     - 1262s
+H    0     0                    1015.0000000  247.87865  75.6%     - 1271s
+H    0     0                    1013.0000000  247.87865  75.5%     - 1271s
+H    0     0                    1011.0000000  247.87865  75.5%     - 1271s
+H    0     0                    1010.0000000  247.87865  75.5%     - 1271s
+     0     0  247.87865    0 3927 1010.00000  247.87865  75.5%     - 1272s
+     0     0  249.03403    0 4139 1010.00000  249.03403  75.3%     - 1325s
+     0     0  249.92028    0 4197 1010.00000  249.92028  75.3%     - 1375s
+H    0     0                    1009.0000000  250.48727  75.2%     - 1429s
+H    0     0                    1008.0000000  250.48727  75.2%     - 1429s
+H    0     0                     999.0000000  250.48727  74.9%     - 1429s
+H    0     0                     998.0000000  250.48727  74.9%     - 1429s
+     0     0  250.48727    0 4012  998.00000  250.48727  74.9%     - 1429s
+     0     0  250.76740    0 4115  998.00000  250.76740  74.9%     - 1467s
+     0     0  250.88216    0 4159  998.00000  250.88216  74.9%     - 1484s
+     0     0  250.93788    0 4063  998.00000  250.93788  74.9%     - 1496s
+H    0     0                     997.0000000  251.34209  74.8%     - 1536s
+H    0     0                     988.0000000  251.34209  74.6%     - 1536s
+H    0     0                     977.0000000  251.34209  74.3%     - 1536s
+H    0     0                     976.0000000  251.34209  74.2%     - 1536s
+     0     0  251.34209    0 4364  976.00000  251.34209  74.2%     - 1536s
+H    0     0                     975.0000000  251.34219  74.2%     - 1537s
+H    0     0                     972.0000000  251.34219  74.1%     - 1537s
+     0     0  251.74603    0 4046  972.00000  251.74603  74.1%     - 1596s
+     0     0  251.90284    0 4200  972.00000  251.90284  74.1%     - 1614s
+     0     0  251.97496    0 4227  972.00000  251.97496  74.1%     - 1627s
+     0     0  252.19740    0 4331  972.00000  252.19740  74.1%     - 1669s
+H    0     0                     969.0000000  252.19749  74.0%     - 1676s
+H    0     0                     968.0000000  252.19749  73.9%     - 1676s
+     0     0  252.55092    0 4441  968.00000  252.55092  73.9%     - 1729s
+     0     0  252.68663    0 4427  968.00000  252.68663  73.9%     - 1763s
+     0     0  252.76220    0 4469  968.00000  252.76220  73.9%     - 1792s
+H    0     0                     954.0000000  252.97242  73.5%     - 1834s
+H    0     0                     953.0000000  252.97242  73.5%     - 1834s
+H    0     0                     952.0000000  252.97242  73.4%     - 1834s
+H    0     0                     951.0000000  252.97242  73.4%     - 1834s
+     0     0  252.97242    0 4412  951.00000  252.97242  73.4%     - 1834s
+     0     0  252.97248    0 4048  951.00000  252.97248  73.4%     - 1858s
+H    0     0                     950.0000000  252.97248  73.4%     - 1907s
+H    0     0                     948.0000000  252.97248  73.3%     - 2131s
+H    0     0                     946.0000000  252.97248  73.3%     - 2138s
+H    0     0                     945.0000000  252.97248  73.2%     - 2140s
+H    0     0                     944.0000000  252.97248  73.2%     - 2140s
+H    0     0                     943.0000000  252.97248  73.2%     - 2142s
+H    0     0                     940.0000000  252.97248  73.1%     - 2143s
+H    0     0                     939.0000000  252.97248  73.1%     - 2143s
+H    0     0                     938.0000000  252.97248  73.0%     - 2144s
+H    0     0                     936.0000000  252.97248  73.0%     - 2146s
+H    0     0                     935.0000000  252.97248  72.9%     - 2147s
+     0     2  252.97248    0 3923  935.00000  252.97248  72.9%     - 2160s
+     1     3  253.57912    1 3919  935.00000  252.97248  72.9% 48132 2213s
+     2     4  257.26146    1 3996  935.00000  253.57950  72.9% 76574 2434s
+     3     5  255.69295    2 4254  935.00000  253.57950  72.9% 88946 2697s
+     4     6  262.23952    2 4242  935.00000  253.57950  72.9% 123848 3204s
+     5     8  262.92193    3 4122  935.00000  253.57950  72.9% 113236 3961s
+     7    10  263.47091    4 4112  935.00000  253.57950  72.9% 129907 4400s
+     9    14  260.97970    2 4488  935.00000  255.69315  72.7% 109356 4777s
+    13    20  262.43313    3 4131  935.00000  255.69329  72.7% 109081 5261s
+    19    22  264.45729    5 4179  935.00000  255.69329  72.7% 98978 5949s
+    21    25  263.50896    4 4101  935.00000  255.69329  72.7% 98799 6397s
+    24    28  264.35420    5 4078  935.00000  255.69329  72.7% 97838 6901s
+H   27    31                     928.0000000  255.69329  72.4% 90204 7200s
+H   28    31                     889.0000000  255.69329  71.2% 88170 7200s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 262
+  MIR: 948
+  StrongCG: 179
+  Zero half: 330
+  RLT: 4737
+  BQP: 6878
+
+Explored 30 nodes (3697274 simplex iterations) in 7200.04 seconds (9459.33 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 10: 889 928 935 ... 945
+
+Time limit reached
+Best objective 8.890000000000e+02, best bound 2.560000000000e+02, gap 71.2036%
+Objective: 889
+Bound: 256
+Total Time: 7202

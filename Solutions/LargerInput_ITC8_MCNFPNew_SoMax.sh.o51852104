@@ -1,0 +1,214 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+
+
+
+------------------------------------
+Bound maximal contacts: 5015
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 6452 rows, 47484 columns and 95508 nonzeros
+Model fingerprint: 0xe29a6376
+Variable types: 5911 continuous, 41573 integer (41573 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 3e+03]
+  RHS range        [1e+00, 3e+03]
+Presolve removed 959 rows and 971 columns
+Presolve time: 0.17s
+Presolved: 5493 rows, 46513 columns, 92980 nonzeros
+Variable types: 97 continuous, 46416 integer (46416 binary)
+
+Root relaxation: objective 0.000000e+00, 11662 iterations, 0.52 seconds (0.60 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0       0.0000000    0.00000  0.00%     -    0s
+
+Explored 1 nodes (11662 simplex iterations) in 0.78 seconds (0.82 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+
+Warm start: 3380
+
+
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 38135
+C_ije vars and cons done: 2080162
+C_ij cons done: 38135
+		
+Model constructed time: 6
+		
+
+
+-------------
+ OPTIMIZE IP 
+-------------
+
+
+Optimize
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 1084668 rows, 1125700 columns and 4293967 nonzeros
+Model fingerprint: 0xf9b536a8
+Variable types: 5911 continuous, 1119789 integer (1119789 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 3e+03]
+  RHS range        [1e+00, 3e+03]
+
+Warning: Completing partial solution with 1078216 unfixed non-continuous variables out of 1119789
+MIP start from previous solve produced solution with objective 3380 (0.93s)
+Loaded MIP start from previous solve with objective 3380
+
+Presolve removed 1959 rows and 1971 columns (presolve time = 5s)...
+Presolve removed 1959 rows and 1971 columns (presolve time = 10s)...
+Presolve removed 1959 rows and 1971 columns (presolve time = 15s)...
+Presolve removed 1959 rows and 2961 columns
+Presolve time: 18.57s
+Presolved: 1082709 rows, 1122739 columns, 4294050 nonzeros
+Variable types: 97 continuous, 1122642 integer (1122642 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Elapsed ordering time = 6s
+Elapsed ordering time = 8s
+Elapsed ordering time = 9s
+Elapsed ordering time = 10s
+Ordering time: 10.40s
+
+Barrier statistics:
+ AA' NZ     : 5.674e+06
+ Factor NZ  : 5.321e+08 (roughly 4.0 GB of memory)
+ Factor Ops : 9.499e+12 (roughly 90 seconds per iteration)
+ Threads    : 4
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   9.90419135e+05  2.28446645e+05  8.59e+03 7.95e-01  6.30e+01    39s
+   1   2.03926672e+05  2.37803603e+05  2.13e+03 6.45e-01  1.53e+01    39s
+   2   8.16744950e+04  2.26771528e+05  6.43e+02 9.59e-02  5.60e+00    39s
+   3   3.52879248e+04  1.76781680e+05  1.57e+02 8.04e-03  1.75e+00    39s
+   4   2.74734133e+04  8.52672771e+04  3.65e+01 1.15e-14  4.76e-01    39s
+   5   3.01351607e+04  5.67351331e+04  1.34e+01 8.44e-15  1.51e-01    40s
+   6   3.24368100e+04  5.00069653e+04  6.94e+00 9.28e-15  9.54e-02    40s
+   7   3.34197493e+04  4.63302553e+04  5.01e+00 5.93e-15  6.90e-02    40s
+   8   3.40084049e+04  4.35545942e+04  3.99e+00 5.68e-15  5.09e-02    40s
+   9   3.44493292e+04  4.09359135e+04  2.87e+00 4.88e-15  3.48e-02    40s
+  10   3.47260972e+04  3.94416166e+04  2.06e+00 5.28e-15  2.54e-02    40s
+  11   3.48658714e+04  3.84240745e+04  1.65e+00 5.20e-15  1.93e-02    40s
+  12   3.49845448e+04  3.73174367e+04  1.22e+00 7.03e-15  1.30e-02    40s
+  13   3.51094555e+04  3.66753113e+04  7.69e-01 3.65e-15  8.69e-03    40s
+  14   3.51803258e+04  3.62563048e+04  5.52e-01 5.52e-15  5.97e-03    40s
+  15   3.52291235e+04  3.59603420e+04  4.30e-01 4.66e-15  4.04e-03    41s
+  16   3.52550778e+04  3.57533278e+04  3.34e-01 6.17e-15  2.76e-03    41s
+  17   3.52660351e+04  3.56293646e+04  2.69e-01 3.93e-15  2.04e-03    41s
+  18   3.52807252e+04  3.55302539e+04  2.01e-01 9.31e-15  1.38e-03    42s
+  19   3.52883190e+04  3.54696373e+04  1.32e-01 6.87e-15  9.89e-04    42s
+  20   3.52932916e+04  3.54121367e+04  8.48e-02 4.86e-15  6.44e-04    43s
+  21   3.52957952e+04  3.53742579e+04  5.71e-02 4.80e-15  4.26e-04    44s
+  22   3.52979749e+04  3.53434074e+04  3.19e-02 5.63e-15  2.46e-04    46s
+  23   3.52997129e+04  3.53208518e+04  1.45e-02 5.82e-15  1.14e-04    80s
+  24   3.53010715e+04  3.53073533e+04  4.60e-03 5.74e-15  3.42e-05   142s
+  25   3.53017612e+04  3.53033046e+04  1.01e-03 6.06e-15  8.30e-06   205s
+  26   3.53019944e+04  3.53023757e+04  6.15e-05 1.02e-14  1.91e-06   269s
+  27   3.53020160e+04  3.53020553e+04  2.73e-06 7.82e-15  1.94e-07   333s
+  28   3.53020196e+04  3.53020248e+04  1.51e-07 9.22e-15  2.55e-08   397s
+  29   3.53020199e+04  3.53020202e+04  1.07e-08 7.90e-15  1.54e-09   461s
+
+Barrier solved model in 29 iterations and 461.02 seconds (564.20 work units)
+Optimal objective 3.53020199e+04
+
+
+Root crossover log...
+
+    4792 DPushes remaining with DInf 0.0000000e+00               461s
+       0 DPushes remaining with DInf 0.0000000e+00               465s
+
+   31148 PPushes remaining with PInf 2.9046461e-06               465s
+       0 PPushes remaining with PInf 0.0000000e+00               467s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 1.6303489e-04    467s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   35800    3.5302020e+04   0.000000e+00   1.630348e-04    467s
+   35801    3.5302020e+04   0.000000e+00   0.000000e+00    467s
+Waiting for other threads to finish...         531s
+Waiting for other threads to finish...         594s
+Waiting for other threads to finish...         657s
+Waiting for other threads to finish...         720s
+Waiting for other threads to finish...         784s
+Waiting for other threads to finish...         847s
+Concurrent spin time: 396.61s (can be avoided by choosing Method=3)
+
+Solved with barrier
+   35801    3.5302020e+04   0.000000e+00   0.000000e+00    864s
+
+Root relaxation: objective 3.530202e+04, 35801 iterations, 843.10 seconds (617.44 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 35302.0199    0 123884 3380.00000 35302.0199   944%     - 7075s
+
+Explored 1 nodes (861516 simplex iterations) in 7200.07 seconds (3874.85 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 3380 
+
+Time limit reached
+Best objective 3.380000000000e+03, best bound 3.530200000000e+04, gap 944.4379%
+Objective: 3380
+Bound: 35302
+Total Time: 7206

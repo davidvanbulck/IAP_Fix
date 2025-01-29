@@ -1,0 +1,1426 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 105
+Slot 1 has bound 29
+Slot 2 has bound 139
+Slot 3 has bound 42
+Slot 4 has bound 33
+Slot 5 has bound 20
+Slot 6 has bound 68
+Slot 7 has bound 100
+Slot 8 has bound 134
+Slot 9 has bound 142
+Slot 10 has bound 83
+Slot 11 has bound 88
+Slot 12 has bound 117
+Slot 13 has bound 7
+Slot 14 has bound 122
+Slot 15 has bound 22
+Slot 16 has bound 61
+Slot 17 has bound 6
+Slot 18 has bound 15
+Slot 19 has bound 41
+Slot 20 has bound 3
+Slot 9 chosen
+New bound: 142
+Slot 0 has bound 45
+Slot 1 has bound 3
+Slot 2 has bound 67
+Slot 3 has bound 8
+Slot 4 has bound 1
+Slot 5 has bound 0
+Slot 6 has bound 15
+Slot 7 has bound 30
+Slot 8 has bound 63
+Slot 10 has bound 31
+Slot 11 has bound 37
+Slot 12 has bound 57
+Slot 13 has bound 0
+Slot 14 has bound 66
+Slot 15 has bound 0
+Slot 16 has bound 15
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 3
+Slot 20 has bound 0
+Slot 2 chosen
+New bound: 209
+Slot 0 has bound 14
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 3
+Slot 7 has bound 5
+Slot 8 has bound 12
+Slot 10 has bound 7
+Slot 11 has bound 7
+Slot 12 has bound 22
+Slot 13 has bound 0
+Slot 14 has bound 25
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 14 chosen
+New bound: 234
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 3
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 12 chosen
+New bound: 237
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 0 chosen
+New bound: 237
+Slot 1 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 1 chosen
+New bound: 237
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 3 chosen
+New bound: 237
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 4 chosen
+New bound: 237
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 5 chosen
+New bound: 237
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 6 chosen
+New bound: 237
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 7 chosen
+New bound: 237
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 8 chosen
+New bound: 237
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 10 chosen
+New bound: 237
+Slot 11 has bound 0
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 11 chosen
+New bound: 237
+Slot 13 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 13 chosen
+New bound: 237
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 15 chosen
+New bound: 237
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 16 chosen
+New bound: 237
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 17 chosen
+New bound: 237
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 18 chosen
+New bound: 237
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 19 chosen
+New bound: 237
+Slot 20 has bound 0
+Slot 20 chosen
+New bound: 237
+All slots considered. Have a look at total inv needed...
+Bound min: 237 thanks to: 1
+Bound min: 238 thanks to: 2
+Bound min: 238 thanks to: 1
+Bound min: 239 thanks to: 2
+Bound min: 239 thanks to: 1
+Bound min: 240 thanks to: 2
+Bound min: 240 thanks to: 1
+Bound min: 241 thanks to: 2
+Bound min: 241 thanks to: 1
+Bound min: 242 thanks to: 2
+Bound min: 242 thanks to: 1
+Bound min: 243 thanks to: 2
+Bound min: 243 thanks to: 1
+Bound min: 244 thanks to: 2
+Bound min: 244 thanks to: 1
+Bound min: 245 thanks to: 2
+Bound min: 245 thanks to: 1
+Bound min: 246 thanks to: 2
+Bound min: 246 thanks to: 1
+Bound min: 247 thanks to: 2
+Bound min: 247 thanks to: 1
+Bound min: 248 thanks to: 2
+Bound min: 248 thanks to: 1
+Bound min: 249 thanks to: 2
+Bound min: 249 thanks to: 1
+Bound min: 250 thanks to: 2
+Bound min: 250 thanks to: 1
+Bound min: 251 thanks to: 2
+Bound min: 251 thanks to: 1
+Bound min: 252 thanks to: 2
+Bound min: 252 thanks to: 1
+Bound min: 253 thanks to: 2
+Bound min: 253 thanks to: 1
+Bound min: 254 thanks to: 2
+Bound min: 254 thanks to: 1
+Bound min: 255 thanks to: 2
+Bound min: 255 thanks to: 1
+Bound min: 256 thanks to: 2
+Bound min: 256 thanks to: 1
+Bound min: 257 thanks to: 2
+Bound min: 257 thanks to: 1
+Bound min: 258 thanks to: 2
+Bound min: 258 thanks to: 1
+Bound min: 259 thanks to: 2
+Bound min: 259 thanks to: 1
+Bound min: 260 thanks to: 2
+Bound min: 260 thanks to: 1
+Bound min: 261 thanks to: 2
+Bound min: 261 thanks to: 1
+Bound min: 262 thanks to: 2
+Bound min: 262 thanks to: 1
+Bound min: 263 thanks to: 2
+Bound min: 263 thanks to: 1
+Bound min: 264 thanks to: 2
+Bound min: 264 thanks to: 1
+Bound min: 265 thanks to: 2
+Bound min: 265 thanks to: 1
+Bound min: 266 thanks to: 2
+Bound min: 266 thanks to: 1
+Bound min: 267 thanks to: 2
+Bound min: 267 thanks to: 1
+Bound min: 268 thanks to: 2
+Bound min: 268 thanks to: 1
+Bound min: 269 thanks to: 2
+Bound min: 269 thanks to: 1
+Bound min: 270 thanks to: 2
+Bound min: 270 thanks to: 1
+Bound min: 271 thanks to: 2
+Bound min: 271 thanks to: 1
+Bound min: 272 thanks to: 2
+Bound min: 272 thanks to: 1
+Bound min: 273 thanks to: 2
+Bound min: 273 thanks to: 1
+Bound min: 274 thanks to: 2
+Bound min: 274 thanks to: 1
+Bound min: 275 thanks to: 2
+Bound min: 275 thanks to: 1
+Bound min: 276 thanks to: 2
+Bound min: 276 thanks to: 1
+Bound min: 277 thanks to: 2
+Bound min: 277 thanks to: 1
+Bound min: 278 thanks to: 2
+Bound min: 278 thanks to: 1
+Bound min: 279 thanks to: 2
+Bound min: 279 thanks to: 1
+Bound min: 280 thanks to: 2
+Bound min: 280 thanks to: 1
+Bound min: 281 thanks to: 2
+Bound min: 281 thanks to: 1
+Bound min: 282 thanks to: 2
+Bound min: 282 thanks to: 1
+Bound min: 283 thanks to: 2
+Bound min: 283 thanks to: 1
+Bound min: 284 thanks to: 2
+Bound min: 284 thanks to: 1
+Bound min: 285 thanks to: 2
+Bound min: 285 thanks to: 1
+Bound min: 286 thanks to: 2
+Bound min: 286 thanks to: 1
+Bound min: 287 thanks to: 2
+Bound min: 287 thanks to: 1
+Bound min: 288 thanks to: 2
+Bound min: 288 thanks to: 1
+Bound min: 290 thanks to: 3
+Bound min: 291 thanks to: 2
+Bound min: 291 thanks to: 1
+Bound min: 293 thanks to: 3
+Bound min: 294 thanks to: 2
+Bound min: 294 thanks to: 1
+Bound min: 296 thanks to: 3
+Bound min: 297 thanks to: 2
+Bound min: 297 thanks to: 1
+Bound min: 299 thanks to: 3
+Bound min: 300 thanks to: 2
+Bound min: 300 thanks to: 1
+Bound min: 302 thanks to: 3
+Bound min: 303 thanks to: 2
+Bound min: 303 thanks to: 1
+Bound min: 305 thanks to: 3
+Bound min: 306 thanks to: 2
+Bound min: 306 thanks to: 1
+Bound min: 308 thanks to: 3
+Bound min: 309 thanks to: 2
+Bound min: 309 thanks to: 1
+Bound min: 311 thanks to: 3
+Bound min: 312 thanks to: 2
+Bound min: 312 thanks to: 1
+Bound min: 314 thanks to: 3
+Bound min: 315 thanks to: 2
+Bound min: 315 thanks to: 1
+Bound min: 317 thanks to: 3
+Bound min: 318 thanks to: 2
+Bound min: 318 thanks to: 1
+Bound min: 320 thanks to: 3
+Bound min: 321 thanks to: 2
+Bound min: 321 thanks to: 1
+Bound min: 323 thanks to: 3
+Bound min: 324 thanks to: 2
+Bound min: 324 thanks to: 1
+Bound min: 326 thanks to: 3
+Bound min: 327 thanks to: 2
+Bound min: 327 thanks to: 1
+Bound min: 329 thanks to: 3
+Bound min: 330 thanks to: 2
+Bound min: 330 thanks to: 1
+Bound min: 332 thanks to: 3
+Bound min: 333 thanks to: 2
+Bound min: 333 thanks to: 1
+Bound min: 335 thanks to: 3
+Bound min: 336 thanks to: 2
+
+
+
+------------------------------------
+Bound minimal contacts: 336
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+-------------
+ SWAP PHASE 
+-------------
+
+
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 2768 rows, 31096 columns and 62465 nonzeros
+Model fingerprint: 0x6cd70e7d
+Variable types: 2494 continuous, 28602 integer (28602 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 6e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+Presolve removed 519 rows and 722 columns
+Presolve time: 0.10s
+Presolved: 2249 rows, 30374 columns, 60748 nonzeros
+Variable types: 0 continuous, 30374 integer (30374 binary)
+
+Root relaxation: objective 9.482000e+03, 5806 iterations, 0.12 seconds (0.13 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    9482.0000000 9482.00000  0.00%     -    0s
+
+Explored 1 nodes (5806 simplex iterations) in 0.28 seconds (0.27 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 9482 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.482000000000e+03, best bound 9.482000000000e+03, gap 0.0000%
+MCNFP Time: 0
+
+
+---------------------------
+SWAP PHASE 
+Iter.	 Obj
+---------------------------
+Objective before improvement phase: 1372
+1	1371
+2	1365
+3	1351
+4	1351
+5	1339
+6	1333
+7	1328
+8	1328
+9	1325
+10	1321
+11	1317
+12	1309
+13	1302
+14	1295
+15	1289
+16	1281
+17	1279
+18	1275
+19	1274
+20	1274
+21	1274
+22	1268
+23	1267
+24	1261
+25	1259
+26	1255
+27	1255
+28	1255
+29	1254
+30	1254
+31	1254
+32	1245
+33	1245
+34	1239
+35	1238
+36	1236
+37	1236
+38	1235
+39	1234
+40	1234
+41	1233
+42	1231
+43	1231
+44	1231
+45	1225
+46	1222
+47	1220
+48	1219
+49	1219
+50	1219
+51	1219
+52	1215
+53	1215
+54	1214
+55	1214
+56	1214
+57	1206
+58	1206
+59	1206
+60	1206
+61	1206
+62	1205
+63	1205
+64	1202
+65	1202
+66	1202
+67	1199
+68	1199
+69	1197
+70	1195
+71	1195
+72	1194
+73	1193
+74	1192
+75	1187
+76	1185
+77	1185
+78	1184
+79	1184
+80	1184
+81	1184
+82	1183
+83	1183
+84	1183
+85	1183
+86	1182
+87	1182
+88	1182
+89	1182
+90	1180
+91	1180
+92	1180
+93	1177
+94	1177
+95	1177
+96	1174
+97	1174
+98	1174
+99	1174
+100	1174
+101	1171
+102	1171
+103	1171
+104	1170
+105	1170
+106	1167
+107	1166
+108	1164
+109	1164
+110	1164
+111	1164
+112	1164
+113	1160
+114	1160
+115	1159
+116	1159
+117	1159
+118	1159
+119	1158
+120	1158
+121	1156
+122	1155
+123	1155
+124	1149
+125	1149
+126	1148
+127	1148
+128	1146
+129	1146
+130	1146
+131	1145
+132	1145
+133	1145
+134	1145
+135	1144
+136	1144
+137	1141
+138	1141
+139	1141
+140	1141
+141	1141
+142	1137
+143	1137
+144	1136
+145	1133
+146	1133
+147	1133
+148	1133
+149	1132
+150	1131
+151	1128
+152	1128
+153	1127
+154	1127
+155	1127
+156	1127
+157	1125
+158	1121
+159	1121
+160	1121
+161	1121
+162	1120
+163	1120
+164	1120
+165	1119
+166	1118
+167	1118
+168	1117
+169	1117
+170	1116
+171	1116
+172	1115
+173	1115
+174	1115
+175	1115
+176	1115
+177	1115
+178	1115
+179	1113
+180	1113
+181	1113
+182	1113
+183	1113
+184	1113
+185	1113
+186	1112
+187	1112
+188	1112
+189	1112
+190	1112
+191	1112
+192	1112
+193	1112
+194	1111
+195	1111
+196	1111
+197	1110
+198	1109
+199	1106
+200	1106
+201	1106
+202	1106
+203	1106
+204	1106
+205	1105
+206	1105
+207	1104
+208	1104
+209	1104
+210	1104
+211	1099
+212	1099
+213	1099
+214	1097
+215	1095
+216	1094
+217	1094
+218	1094
+219	1094
+220	1094
+221	1094
+222	1094
+223	1094
+224	1094
+225	1094
+226	1093
+227	1091
+228	1091
+229	1091
+230	1091
+231	1087
+232	1087
+233	1084
+234	1083
+235	1083
+236	1082
+237	1082
+238	1078
+239	1078
+240	1078
+241	1078
+242	1077
+243	1077
+244	1075
+245	1074
+246	1074
+247	1072
+248	1072
+249	1072
+250	1072
+251	1072
+252	1071
+253	1071
+254	1071
+255	1070
+256	1070
+257	1068
+258	1068
+259	1067
+260	1067
+261	1067
+262	1067
+263	1067
+264	1067
+265	1067
+266	1067
+267	1066
+268	1064
+269	1064
+270	1064
+271	1063
+272	1063
+273	1063
+274	1063
+275	1063
+276	1063
+277	1063
+278	1063
+279	1063
+280	1062
+281	1062
+282	1062
+283	1062
+284	1062
+285	1060
+286	1058
+287	1058
+288	1058
+289	1058
+290	1058
+291	1058
+292	1058
+293	1058
+294	1058
+295	1058
+296	1058
+297	1058
+298	1058
+299	1058
+300	1058
+301	1058
+302	1058
+303	1058
+304	1058
+305	1058
+306	1057
+307	1057
+308	1057
+309	1057
+310	1055
+311	1055
+312	1055
+313	1054
+314	1054
+315	1053
+316	1053
+317	1053
+318	1053
+319	1053
+320	1053
+321	1053
+322	1053
+323	1053
+324	1053
+325	1053
+326	1053
+327	1053
+328	1053
+329	1052
+330	1052
+331	1052
+332	1051
+333	1051
+334	1051
+335	1051
+336	1051
+337	1051
+338	1051
+339	1051
+340	1051
+341	1051
+342	1051
+343	1051
+344	1051
+345	1051
+346	1050
+347	1050
+348	1049
+349	1048
+350	1048
+351	1047
+352	1047
+353	1047
+354	1047
+355	1047
+356	1047
+357	1047
+358	1047
+359	1047
+360	1047
+361	1047
+362	1047
+363	1047
+364	1047
+365	1047
+366	1046
+367	1046
+368	1046
+369	1046
+370	1046
+371	1046
+372	1046
+373	1044
+374	1044
+375	1044
+376	1044
+377	1044
+378	1044
+379	1044
+380	1044
+381	1044
+382	1044
+383	1044
+384	1037
+385	1037
+386	1037
+387	1037
+388	1037
+389	1037
+390	1037
+391	1037
+392	1037
+393	1036
+394	1036
+395	1035
+396	1035
+397	1035
+398	1035
+399	1035
+400	1035
+401	1035
+402	1035
+403	1035
+404	1035
+405	1035
+406	1035
+407	1035
+408	1035
+409	1035
+410	1035
+411	1033
+412	1033
+413	1033
+414	1033
+415	1033
+416	1033
+417	1033
+418	1033
+419	1033
+420	1033
+421	1033
+422	1033
+423	1032
+424	1032
+425	1032
+426	1032
+427	1032
+428	1032
+429	1032
+430	1032
+431	1032
+432	1032
+433	1031
+434	1031
+435	1031
+436	1031
+437	1031
+438	1031
+439	1029
+440	1029
+441	1029
+442	1029
+443	1029
+444	1029
+445	1029
+446	1029
+447	1029
+448	1029
+449	1029
+450	1029
+451	1029
+452	1029
+453	1029
+454	1025
+455	1025
+456	1025
+457	1025
+458	1025
+459	1025
+460	1025
+461	1025
+462	1025
+463	1025
+464	1025
+465	1025
+466	1025
+467	1025
+468	1025
+469	1025
+470	1025
+471	1025
+472	1025
+473	1025
+474	1025
+475	1024
+476	1023
+477	1023
+478	1023
+479	1023
+480	1023
+481	1023
+482	1023
+483	1023
+484	1023
+485	1023
+486	1023
+487	1023
+488	1023
+489	1023
+490	1023
+491	1023
+492	1023
+493	1023
+494	1023
+495	1023
+496	1023
+497	1023
+498	1023
+499	1023
+500	1023
+501	1022
+502	1021
+503	1021
+504	1021
+505	1021
+506	1021
+507	1021
+508	1021
+509	1021
+510	1021
+511	1021
+512	1021
+513	1021
+514	1021
+515	1021
+516	1021
+517	1021
+518	1021
+519	1021
+520	1020
+521	1020
+522	1020
+523	1020
+524	1020
+525	1020
+526	1020
+527	1020
+528	1020
+529	1020
+530	1020
+531	1020
+532	1020
+533	1019
+534	1019
+535	1018
+536	1018
+537	1017
+538	1017
+539	1017
+540	1017
+541	1017
+542	1017
+543	1016
+544	1016
+545	1016
+546	1016
+547	1016
+548	1016
+549	1016
+550	1014
+551	1014
+552	1014
+553	1014
+554	1013
+555	1013
+556	1013
+557	1013
+558	1013
+559	1013
+560	1013
+561	1013
+562	1013
+563	1013
+564	1013
+565	1013
+566	1013
+567	1013
+568	1013
+569	1013
+570	1013
+571	1013
+572	1013
+573	1013
+574	1013
+575	1013
+576	1013
+577	1013
+578	1013
+579	1013
+580	1013
+581	1013
+582	1013
+583	1013
+584	1013
+585	1013
+586	1013
+587	1013
+588	1012
+589	1012
+590	1012
+591	1012
+592	1012
+593	1012
+594	1012
+595	1012
+596	1012
+597	1012
+598	1012
+599	1012
+600	1012
+601	1012
+602	1011
+603	1011
+604	1011
+605	1011
+606	1011
+607	1011
+608	1011
+609	1011
+610	1011
+611	1011
+612	1011
+613	1011
+614	1011
+615	1011
+616	1011
+617	1011
+618	1011
+619	1011
+620	1011
+621	1011
+622	1011
+623	1011
+624	1011
+625	1010
+626	1010
+627	1010
+628	1010
+629	1010
+630	1010
+631	1010
+632	1010
+633	1010
+634	1010
+635	1010
+636	1010
+637	1010
+638	1010
+639	1010
+640	1010
+641	1010
+642	1010
+643	1010
+644	1010
+645	1010
+646	1010
+647	1010
+648	1010
+649	1009
+650	1009
+651	1009
+652	1009
+653	1009
+654	1009
+655	1009
+656	1009
+657	1009
+658	1009
+659	1009
+660	1009
+661	1009
+662	1009
+663	1009
+664	1009
+665	1009
+666	1009
+667	1009
+668	1009
+669	1007
+670	1007
+671	1007
+672	1007
+673	1007
+674	1007
+675	1007
+676	1007
+677	1007
+678	1007
+679	1006
+680	1006
+681	1006
+682	1006
+683	1006
+684	1006
+685	1006
+686	1005
+687	1005
+688	1005
+689	1005
+690	1005
+691	1005
+692	1005
+693	1005
+694	1005
+695	1005
+696	1005
+697	1005
+698	1004
+699	1004
+700	1004
+701	1004
+702	1004
+703	1003
+704	1003
+705	1003
+706	1002
+707	1002
+708	1002
+709	1002
+710	1002
+711	1002
+712	1002
+713	1002
+714	1002
+715	1002
+716	1001
+717	1001
+718	1001
+719	1001
+720	1001
+721	1001
+722	1001
+723	1001
+724	1001
+725	1001
+726	1001
+727	1001
+728	1001
+729	1001
+730	1001
+731	1001
+732	1001
+733	1001
+734	1000
+735	1000
+736	1000
+737	1000
+738	999
+739	999
+740	999
+741	998
+742	998
+743	998
+744	998
+745	998
+746	998
+747	998
+748	998
+749	998
+750	998
+751	998
+752	998
+753	998
+754	998
+755	998
+756	998
+757	998
+758	998
+759	998
+760	998
+761	998
+762	997
+763	997
+764	997
+765	997
+766	997
+767	997
+768	994
+769	994
+770	994
+771	994
+772	994
+773	994
+774	994
+775	994
+776	994
+777	994
+778	994
+779	994
+780	994
+781	994
+782	994
+783	994
+784	994
+785	994
+786	994
+787	994
+788	994
+789	994
+790	993
+791	993
+792	993
+793	993
+794	993
+795	993
+796	993
+797	992
+798	992
+799	992
+800	992
+801	992
+802	992
+803	992
+804	992
+805	992
+806	992
+807	992
+808	991
+809	991
+810	991
+811	990
+812	990
+813	990
+814	990
+815	990
+816	990
+817	990
+818	989
+819	989
+820	989
+821	989
+822	989
+823	989
+824	989
+825	989
+826	989
+827	989
+828	989
+829	989
+830	989
+831	989
+832	989
+833	989
+834	989
+835	989
+836	989
+837	989
+838	989
+839	989
+840	989
+841	989
+842	989
+843	989
+844	989
+845	989
+846	989
+847	989
+848	989
+849	989
+850	989
+851	989
+852	989
+853	989
+854	989
+855	989
+856	989
+857	989
+858	989
+859	989
+860	989
+861	989
+862	989
+863	989
+864	989
+865	989
+866	989
+867	989
+868	989
+
+
+Objective after improvement phase: 989
+Swap Time: 48
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 68265
+C_ij cons done
+		
+Model constructed time: 53
+		
+
+
+-----------------------------------------------------------
+Fix-and-optimize
+Time (s.)	Obj		Oper		Size
+-----------------------------------------------------------
+55		989		Inv		0.05
+57		989		Inv		0.06
+59		989		Slots		0.01
+89		989		Slots		0.02
+119		989		Slots		0.01
+122		989		Slots		0.01
+152		989		Slots		0.02
+154		989		Slots		0.01
+156		989		Inv		0.07
+186		989		Slots		0.02
+199		989		Exams		0.05
+229		988		Slots		0.01
+237		988		Exams		0.06
+240		987		Inv		0.08
+270		987		Slots		0.01
+300		986		Exams		0.07
+330		985		Exams		0.06
+332		985		Inv		0.09
+335		977		Inv		0.1
+365		977		Slots		0.01
+373		974		Inv		0.11
+401		974		Exams		0.05
+403		974		Slots		0.01
+430		973		Exams		0.06
+438		970		Inv		0.12
+443		964		Inv		0.13
+473		964		Exams		0.07
+492		964		Exams		0.06
+495		964		Slots		0.02
+525		964		Exams		0.07
+555		962		Slots		0.03
+559		958		Inv		0.14
+589		957		Slots		0.02
+619		957		Exams		0.06
+Objective: 957
+Bound: 946
+Total Time: 619

@@ -1,0 +1,5087 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 1
+Slot 1 has bound 1
+Slot 2 has bound 1
+Slot 3 has bound 7
+Slot 4 has bound 3
+Slot 5 has bound 7
+Slot 6 has bound 3
+Slot 7 has bound 8
+Slot 8 has bound 19
+Slot 9 has bound 8
+Slot 10 has bound 10
+Slot 11 has bound 15
+Slot 12 has bound 5
+Slot 13 has bound 0
+Slot 14 has bound 12
+Slot 15 has bound 9
+Slot 16 has bound 14
+Slot 17 has bound 9
+Slot 18 has bound 9
+Slot 19 has bound 7
+Slot 20 has bound 15
+Slot 21 has bound 1
+Slot 22 has bound 5
+Slot 23 has bound 9
+Slot 24 has bound 17
+Slot 25 has bound 2
+Slot 26 has bound 7
+Slot 27 has bound 12
+Slot 28 has bound 6
+Slot 29 has bound 12
+Slot 30 has bound 9
+Slot 31 has bound 3
+Slot 32 has bound 9
+Slot 33 has bound 5
+Slot 34 has bound 11
+Slot 35 has bound 4
+Slot 36 has bound 1
+Slot 37 has bound 0
+Slot 38 has bound 5
+Slot 39 has bound 11
+Slot 40 has bound 15
+Slot 41 has bound 13
+Slot 42 has bound 9
+Slot 43 has bound 10
+Slot 44 has bound 18
+Slot 45 has bound 1
+Slot 46 has bound 9
+Slot 47 has bound 7
+Slot 48 has bound 6
+Slot 49 has bound 0
+Slot 50 has bound 8
+Slot 51 has bound 4
+Slot 52 has bound 22
+Slot 53 has bound 6
+Slot 54 has bound 7
+Slot 55 has bound 4
+Slot 56 has bound 2
+Slot 57 has bound 5
+Slot 58 has bound 14
+Slot 59 has bound 1
+Slot 60 has bound 12
+Slot 61 has bound 1
+Slot 62 has bound 6
+Slot 63 has bound 0
+Slot 64 has bound 19
+Slot 65 has bound 9
+Slot 66 has bound 7
+Slot 67 has bound 13
+Slot 68 has bound 7
+Slot 69 has bound 83
+Slot 70 has bound 66
+Slot 71 has bound 74
+Slot 72 has bound 76
+Slot 73 has bound 74
+Slot 74 has bound 71
+Slot 75 has bound 66
+Slot 76 has bound 67
+Slot 77 has bound 70
+Slot 78 has bound 75
+Slot 79 has bound 75
+Slot 80 has bound 66
+Slot 81 has bound 79
+Slot 82 has bound 66
+Slot 83 has bound 66
+Slot 84 has bound 1
+Slot 85 has bound 1
+Slot 69 chosen
+New bound: 83
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 3
+Slot 4 has bound 0
+Slot 5 has bound 3
+Slot 6 has bound 0
+Slot 7 has bound 2
+Slot 8 has bound 13
+Slot 9 has bound 5
+Slot 10 has bound 4
+Slot 11 has bound 12
+Slot 12 has bound 2
+Slot 13 has bound 0
+Slot 14 has bound 8
+Slot 15 has bound 2
+Slot 16 has bound 8
+Slot 17 has bound 6
+Slot 18 has bound 6
+Slot 19 has bound 3
+Slot 20 has bound 11
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 3
+Slot 24 has bound 14
+Slot 25 has bound 0
+Slot 26 has bound 2
+Slot 27 has bound 9
+Slot 28 has bound 1
+Slot 29 has bound 5
+Slot 30 has bound 2
+Slot 31 has bound 0
+Slot 32 has bound 1
+Slot 33 has bound 2
+Slot 34 has bound 5
+Slot 35 has bound 1
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 1
+Slot 39 has bound 3
+Slot 40 has bound 6
+Slot 41 has bound 7
+Slot 42 has bound 0
+Slot 43 has bound 3
+Slot 44 has bound 9
+Slot 45 has bound 0
+Slot 46 has bound 2
+Slot 47 has bound 2
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 4
+Slot 51 has bound 1
+Slot 52 has bound 18
+Slot 53 has bound 2
+Slot 54 has bound 2
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 1
+Slot 58 has bound 5
+Slot 59 has bound 0
+Slot 60 has bound 5
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 4
+Slot 65 has bound 2
+Slot 66 has bound 3
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 2
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 4
+Slot 78 has bound 0
+Slot 79 has bound 1
+Slot 80 has bound 0
+Slot 81 has bound 3
+Slot 82 has bound 21
+Slot 83 has bound 38
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 83 chosen
+New bound: 121
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 3
+Slot 4 has bound 0
+Slot 5 has bound 2
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 10
+Slot 9 has bound 2
+Slot 10 has bound 4
+Slot 11 has bound 11
+Slot 12 has bound 1
+Slot 13 has bound 0
+Slot 14 has bound 6
+Slot 15 has bound 2
+Slot 16 has bound 7
+Slot 17 has bound 5
+Slot 18 has bound 5
+Slot 19 has bound 3
+Slot 20 has bound 9
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 3
+Slot 24 has bound 13
+Slot 25 has bound 0
+Slot 26 has bound 1
+Slot 27 has bound 6
+Slot 28 has bound 0
+Slot 29 has bound 3
+Slot 30 has bound 1
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 5
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 2
+Slot 40 has bound 5
+Slot 41 has bound 6
+Slot 42 has bound 0
+Slot 43 has bound 2
+Slot 44 has bound 9
+Slot 45 has bound 0
+Slot 46 has bound 2
+Slot 47 has bound 1
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 2
+Slot 51 has bound 0
+Slot 52 has bound 15
+Slot 53 has bound 1
+Slot 54 has bound 1
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 4
+Slot 59 has bound 0
+Slot 60 has bound 5
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 4
+Slot 65 has bound 1
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 52 chosen
+New bound: 136
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 1
+Slot 4 has bound 0
+Slot 5 has bound 1
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 5
+Slot 9 has bound 0
+Slot 10 has bound 1
+Slot 11 has bound 11
+Slot 12 has bound 1
+Slot 13 has bound 0
+Slot 14 has bound 4
+Slot 15 has bound 1
+Slot 16 has bound 5
+Slot 17 has bound 2
+Slot 18 has bound 2
+Slot 19 has bound 0
+Slot 20 has bound 4
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 2
+Slot 24 has bound 8
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 3
+Slot 28 has bound 0
+Slot 29 has bound 2
+Slot 30 has bound 1
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 3
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 1
+Slot 40 has bound 1
+Slot 41 has bound 5
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 5
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 4
+Slot 59 has bound 0
+Slot 60 has bound 4
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 3
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 11 chosen
+New bound: 147
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 1
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 1
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 5
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 1
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 1
+Slot 40 has bound 0
+Slot 41 has bound 5
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 4
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 3
+Slot 59 has bound 0
+Slot 60 has bound 3
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 3
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 24 chosen
+New bound: 152
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 41 has bound 3
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 3
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 2
+Slot 59 has bound 0
+Slot 60 has bound 3
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 2
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 41 chosen
+New bound: 155
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 44 has bound 2
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 1
+Slot 59 has bound 0
+Slot 60 has bound 2
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 1
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 44 chosen
+New bound: 157
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 1
+Slot 59 has bound 0
+Slot 60 has bound 2
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 1
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 60 chosen
+New bound: 159
+Slot 0 has bound 0
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 0 chosen
+New bound: 159
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 1 chosen
+New bound: 159
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 2 chosen
+New bound: 159
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 3 chosen
+New bound: 159
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 4 chosen
+New bound: 159
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 5 chosen
+New bound: 159
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 6 chosen
+New bound: 159
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 7 chosen
+New bound: 159
+Slot 8 has bound 0
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 8 chosen
+New bound: 159
+Slot 9 has bound 0
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 9 chosen
+New bound: 159
+Slot 10 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 10 chosen
+New bound: 159
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 12 chosen
+New bound: 159
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 13 chosen
+New bound: 159
+Slot 14 has bound 0
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 14 chosen
+New bound: 159
+Slot 15 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 15 chosen
+New bound: 159
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 16 chosen
+New bound: 159
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 17 chosen
+New bound: 159
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 18 chosen
+New bound: 159
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 19 chosen
+New bound: 159
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 20 chosen
+New bound: 159
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 21 chosen
+New bound: 159
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 22 chosen
+New bound: 159
+Slot 23 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 23 chosen
+New bound: 159
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 25 chosen
+New bound: 159
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 26 chosen
+New bound: 159
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 27 chosen
+New bound: 159
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 28 chosen
+New bound: 159
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 29 chosen
+New bound: 159
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 30 chosen
+New bound: 159
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 31 chosen
+New bound: 159
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 32 chosen
+New bound: 159
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 33 chosen
+New bound: 159
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 34 chosen
+New bound: 159
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 35 chosen
+New bound: 159
+Slot 36 has bound 0
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 36 chosen
+New bound: 159
+Slot 37 has bound 0
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 37 chosen
+New bound: 159
+Slot 38 has bound 0
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 38 chosen
+New bound: 159
+Slot 39 has bound 0
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 39 chosen
+New bound: 159
+Slot 40 has bound 0
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 40 chosen
+New bound: 159
+Slot 42 has bound 0
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 42 chosen
+New bound: 159
+Slot 43 has bound 0
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 43 chosen
+New bound: 159
+Slot 45 has bound 0
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 45 chosen
+New bound: 159
+Slot 46 has bound 0
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 46 chosen
+New bound: 159
+Slot 47 has bound 0
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 47 chosen
+New bound: 159
+Slot 48 has bound 0
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 48 chosen
+New bound: 159
+Slot 49 has bound 0
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 49 chosen
+New bound: 159
+Slot 50 has bound 0
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 50 chosen
+New bound: 159
+Slot 51 has bound 0
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 51 chosen
+New bound: 159
+Slot 53 has bound 0
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 53 chosen
+New bound: 159
+Slot 54 has bound 0
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 54 chosen
+New bound: 159
+Slot 55 has bound 0
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 55 chosen
+New bound: 159
+Slot 56 has bound 0
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 56 chosen
+New bound: 159
+Slot 57 has bound 0
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 57 chosen
+New bound: 159
+Slot 58 has bound 0
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 58 chosen
+New bound: 159
+Slot 59 has bound 0
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 59 chosen
+New bound: 159
+Slot 61 has bound 0
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 61 chosen
+New bound: 159
+Slot 62 has bound 0
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 62 chosen
+New bound: 159
+Slot 63 has bound 0
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 63 chosen
+New bound: 159
+Slot 64 has bound 0
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 64 chosen
+New bound: 159
+Slot 65 has bound 0
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 65 chosen
+New bound: 159
+Slot 66 has bound 0
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 66 chosen
+New bound: 159
+Slot 67 has bound 0
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 67 chosen
+New bound: 159
+Slot 68 has bound 0
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 68 chosen
+New bound: 159
+Slot 70 has bound 0
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 70 chosen
+New bound: 159
+Slot 71 has bound 0
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 71 chosen
+New bound: 159
+Slot 72 has bound 0
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 72 chosen
+New bound: 159
+Slot 73 has bound 0
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 73 chosen
+New bound: 159
+Slot 74 has bound 0
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 74 chosen
+New bound: 159
+Slot 75 has bound 0
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 75 chosen
+New bound: 159
+Slot 76 has bound 0
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 76 chosen
+New bound: 159
+Slot 77 has bound 0
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 77 chosen
+New bound: 159
+Slot 78 has bound 0
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 78 chosen
+New bound: 159
+Slot 79 has bound 0
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 79 chosen
+New bound: 159
+Slot 80 has bound 0
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 80 chosen
+New bound: 159
+Slot 81 has bound 0
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 81 chosen
+New bound: 159
+Slot 82 has bound 0
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 82 chosen
+New bound: 159
+Slot 84 has bound 0
+Slot 85 has bound 0
+Slot 84 chosen
+New bound: 159
+Slot 85 has bound 0
+Slot 85 chosen
+New bound: 159
+All slots considered. Have a look at total inv needed...
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 159 thanks to: 1
+Bound min: 160 thanks to: 2
+Bound min: 160 thanks to: 1
+Bound min: 161 thanks to: 2
+Bound min: 161 thanks to: 1
+Bound min: 162 thanks to: 2
+Bound min: 162 thanks to: 1
+Bound min: 163 thanks to: 2
+Bound min: 163 thanks to: 1
+Bound min: 164 thanks to: 2
+Bound min: 164 thanks to: 1
+Bound min: 165 thanks to: 2
+Bound min: 165 thanks to: 1
+Bound min: 166 thanks to: 2
+Bound min: 166 thanks to: 1
+Bound min: 167 thanks to: 2
+Bound min: 167 thanks to: 1
+Bound min: 168 thanks to: 2
+Bound min: 168 thanks to: 1
+Bound min: 169 thanks to: 2
+Bound min: 169 thanks to: 1
+Bound min: 170 thanks to: 2
+Bound min: 170 thanks to: 1
+Bound min: 171 thanks to: 2
+Bound min: 171 thanks to: 1
+Bound min: 172 thanks to: 2
+Bound min: 172 thanks to: 1
+Bound min: 173 thanks to: 2
+Bound min: 173 thanks to: 1
+Bound min: 174 thanks to: 2
+Bound min: 174 thanks to: 1
+Bound min: 175 thanks to: 2
+Bound min: 175 thanks to: 1
+Bound min: 176 thanks to: 2
+Bound min: 176 thanks to: 1
+Bound min: 177 thanks to: 2
+Bound min: 177 thanks to: 1
+Bound min: 178 thanks to: 2
+Bound min: 178 thanks to: 1
+Bound min: 179 thanks to: 2
+Bound min: 179 thanks to: 1
+Bound min: 180 thanks to: 2
+Bound min: 180 thanks to: 1
+Bound min: 181 thanks to: 2
+Bound min: 181 thanks to: 1
+Bound min: 182 thanks to: 2
+Bound min: 182 thanks to: 1
+Bound min: 183 thanks to: 2
+Bound min: 183 thanks to: 1
+Bound min: 184 thanks to: 2
+Bound min: 184 thanks to: 1
+Bound min: 185 thanks to: 2
+Bound min: 185 thanks to: 1
+Bound min: 186 thanks to: 2
+Bound min: 186 thanks to: 1
+Bound min: 187 thanks to: 2
+Bound min: 187 thanks to: 1
+Bound min: 188 thanks to: 2
+Bound min: 188 thanks to: 1
+Bound min: 189 thanks to: 2
+Bound min: 189 thanks to: 1
+Bound min: 190 thanks to: 2
+Bound min: 190 thanks to: 1
+Bound min: 191 thanks to: 2
+Bound min: 191 thanks to: 1
+Bound min: 192 thanks to: 2
+Bound min: 192 thanks to: 1
+Bound min: 193 thanks to: 2
+Bound min: 193 thanks to: 1
+Bound min: 194 thanks to: 2
+Bound min: 194 thanks to: 1
+Bound min: 195 thanks to: 2
+Bound min: 195 thanks to: 1
+Bound min: 196 thanks to: 2
+Bound min: 196 thanks to: 1
+Bound min: 197 thanks to: 2
+Bound min: 197 thanks to: 1
+Bound min: 198 thanks to: 2
+Bound min: 198 thanks to: 1
+Bound min: 199 thanks to: 2
+Bound min: 199 thanks to: 1
+Bound min: 200 thanks to: 2
+Bound min: 200 thanks to: 1
+Bound min: 201 thanks to: 2
+Bound min: 201 thanks to: 1
+Bound min: 202 thanks to: 2
+Bound min: 202 thanks to: 1
+Bound min: 203 thanks to: 2
+Bound min: 203 thanks to: 1
+Bound min: 204 thanks to: 2
+Bound min: 204 thanks to: 1
+Bound min: 205 thanks to: 2
+Bound min: 205 thanks to: 1
+Bound min: 206 thanks to: 2
+Bound min: 206 thanks to: 1
+Bound min: 207 thanks to: 2
+Bound min: 207 thanks to: 1
+Bound min: 208 thanks to: 2
+Bound min: 208 thanks to: 1
+Bound min: 209 thanks to: 2
+Bound min: 209 thanks to: 1
+Bound min: 210 thanks to: 2
+Bound min: 210 thanks to: 1
+Bound min: 211 thanks to: 2
+Bound min: 211 thanks to: 1
+Bound min: 212 thanks to: 2
+Bound min: 212 thanks to: 1
+Bound min: 213 thanks to: 2
+Bound min: 213 thanks to: 1
+Bound min: 214 thanks to: 2
+Bound min: 214 thanks to: 1
+Bound min: 215 thanks to: 2
+Bound min: 215 thanks to: 1
+Bound min: 216 thanks to: 2
+Bound min: 216 thanks to: 1
+Bound min: 217 thanks to: 2
+Bound min: 217 thanks to: 1
+Bound min: 218 thanks to: 2
+Bound min: 218 thanks to: 1
+Bound min: 219 thanks to: 2
+
+
+
+------------------------------------
+Bound minimal contacts: 219
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+-------------
+ SWAP PHASE 
+-------------
+
+
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 4280 rows, 20935 columns and 42298 nonzeros
+Model fingerprint: 0xb720ca76
+Variable types: 3851 continuous, 17084 integer (17084 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 6e+01]
+  Bounds range     [1e+00, 1e+03]
+  RHS range        [1e+00, 1e+03]
+Presolve removed 787 rows and 799 columns
+Presolve time: 0.07s
+Presolved: 3493 rows, 20136 columns, 40256 nonzeros
+Variable types: 32 continuous, 20104 integer (20104 binary)
+
+Root relaxation: objective 1.613700e+04, 9499 iterations, 0.17 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    16137.000000 16137.0000  0.00%     -    0s
+
+Explored 1 nodes (9499 simplex iterations) in 0.28 seconds (0.28 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 16137 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.613700000000e+04, best bound 1.613700000000e+04, gap 0.0000%
+MCNFP Time: 0
+
+
+---------------------------
+SWAP PHASE 
+Iter.	 Obj
+---------------------------
+Objective before improvement phase: 1466
+1	1465
+2	1463
+3	1460
+4	1456
+5	1454
+6	1451
+7	1451
+8	1451
+9	1451
+10	1451
+11	1450
+12	1450
+13	1450
+14	1450
+15	1450
+16	1450
+17	1450
+18	1447
+19	1447
+20	1447
+21	1447
+22	1447
+23	1446
+24	1443
+25	1441
+26	1441
+27	1441
+28	1440
+29	1437
+30	1437
+31	1436
+32	1436
+33	1435
+34	1433
+35	1433
+36	1433
+37	1433
+38	1431
+39	1428
+40	1428
+41	1428
+42	1424
+43	1424
+44	1424
+45	1424
+46	1423
+47	1423
+48	1423
+49	1420
+50	1418
+51	1417
+52	1416
+53	1414
+54	1414
+55	1414
+56	1413
+57	1413
+58	1413
+59	1413
+60	1413
+61	1413
+62	1413
+63	1413
+64	1412
+65	1412
+66	1409
+67	1408
+68	1408
+69	1406
+70	1406
+71	1406
+72	1406
+73	1406
+74	1404
+75	1404
+76	1403
+77	1403
+78	1403
+79	1403
+80	1403
+81	1403
+82	1403
+83	1403
+84	1403
+85	1400
+86	1400
+87	1400
+88	1399
+89	1398
+90	1397
+91	1395
+92	1394
+93	1394
+94	1393
+95	1391
+96	1391
+97	1388
+98	1383
+99	1383
+100	1383
+101	1381
+102	1381
+103	1381
+104	1380
+105	1380
+106	1380
+107	1380
+108	1380
+109	1380
+110	1380
+111	1380
+112	1380
+113	1380
+114	1380
+115	1380
+116	1380
+117	1380
+118	1380
+119	1380
+120	1380
+121	1380
+122	1380
+123	1379
+124	1378
+125	1378
+126	1378
+127	1378
+128	1375
+129	1375
+130	1375
+131	1375
+132	1375
+133	1375
+134	1375
+135	1374
+136	1374
+137	1372
+138	1372
+139	1372
+140	1372
+141	1369
+142	1368
+143	1368
+144	1368
+145	1367
+146	1367
+147	1367
+148	1367
+149	1367
+150	1367
+151	1367
+152	1367
+153	1367
+154	1366
+155	1366
+156	1366
+157	1365
+158	1363
+159	1361
+160	1361
+161	1354
+162	1354
+163	1354
+164	1352
+165	1351
+166	1351
+167	1351
+168	1351
+169	1351
+170	1351
+171	1351
+172	1351
+173	1351
+174	1351
+175	1351
+176	1351
+177	1351
+178	1351
+179	1351
+180	1350
+181	1350
+182	1349
+183	1349
+184	1349
+185	1349
+186	1349
+187	1349
+188	1349
+189	1349
+190	1349
+191	1349
+192	1348
+193	1348
+194	1346
+195	1346
+196	1346
+197	1346
+198	1346
+199	1346
+200	1346
+201	1346
+202	1344
+203	1344
+204	1344
+205	1342
+206	1342
+207	1342
+208	1342
+209	1341
+210	1341
+211	1341
+212	1341
+213	1341
+214	1341
+215	1341
+216	1336
+217	1335
+218	1335
+219	1335
+220	1335
+221	1335
+222	1335
+223	1334
+224	1334
+225	1334
+226	1332
+227	1332
+228	1332
+229	1332
+230	1327
+231	1327
+232	1327
+233	1327
+234	1327
+235	1327
+236	1327
+237	1327
+238	1327
+239	1327
+240	1327
+241	1327
+242	1327
+243	1327
+244	1327
+245	1327
+246	1327
+247	1327
+248	1327
+249	1327
+250	1327
+251	1327
+252	1327
+253	1327
+254	1327
+255	1327
+256	1327
+257	1327
+258	1326
+259	1326
+260	1326
+261	1326
+262	1326
+263	1325
+264	1325
+265	1324
+266	1324
+267	1323
+268	1323
+269	1323
+270	1323
+271	1320
+272	1320
+273	1320
+274	1320
+275	1320
+276	1320
+277	1320
+278	1320
+279	1320
+280	1320
+281	1317
+282	1317
+283	1317
+284	1317
+285	1316
+286	1314
+287	1314
+288	1314
+289	1314
+290	1314
+291	1314
+292	1314
+293	1314
+294	1314
+295	1314
+296	1314
+297	1313
+298	1312
+299	1312
+300	1310
+301	1309
+302	1308
+303	1308
+304	1308
+305	1307
+306	1306
+307	1305
+308	1304
+309	1304
+310	1304
+311	1304
+312	1302
+313	1302
+314	1301
+315	1298
+316	1298
+317	1298
+318	1298
+319	1296
+320	1296
+321	1296
+322	1296
+323	1296
+324	1296
+325	1296
+326	1296
+327	1296
+328	1296
+329	1296
+330	1296
+331	1296
+332	1296
+333	1295
+334	1295
+335	1295
+336	1295
+337	1295
+338	1295
+339	1294
+340	1294
+341	1294
+342	1293
+343	1293
+344	1293
+345	1293
+346	1293
+347	1292
+348	1292
+349	1292
+350	1292
+351	1292
+352	1292
+353	1291
+354	1291
+355	1291
+356	1291
+357	1291
+358	1291
+359	1291
+360	1291
+361	1291
+362	1290
+363	1289
+364	1289
+365	1289
+366	1286
+367	1286
+368	1286
+369	1286
+370	1286
+371	1286
+372	1286
+373	1286
+374	1286
+375	1286
+376	1286
+377	1286
+378	1286
+379	1284
+380	1284
+381	1284
+382	1284
+383	1282
+384	1282
+385	1282
+386	1282
+387	1282
+388	1281
+389	1281
+390	1281
+391	1281
+392	1281
+393	1281
+394	1281
+395	1281
+396	1281
+397	1281
+398	1281
+399	1281
+400	1281
+401	1281
+402	1281
+403	1281
+404	1281
+405	1281
+406	1281
+407	1281
+408	1281
+409	1281
+410	1281
+411	1281
+412	1281
+413	1281
+414	1281
+415	1276
+416	1276
+417	1275
+418	1275
+419	1275
+420	1275
+421	1275
+422	1275
+423	1274
+424	1273
+425	1273
+426	1273
+427	1273
+428	1273
+429	1273
+430	1273
+431	1273
+432	1273
+433	1273
+434	1273
+435	1273
+436	1273
+437	1273
+438	1273
+439	1273
+440	1272
+441	1272
+442	1272
+443	1272
+444	1272
+445	1272
+446	1272
+447	1272
+448	1272
+449	1272
+450	1272
+451	1272
+452	1272
+453	1272
+454	1272
+455	1272
+456	1272
+457	1272
+458	1272
+459	1272
+460	1272
+461	1272
+462	1272
+463	1271
+464	1271
+465	1271
+466	1271
+467	1271
+468	1270
+469	1270
+470	1270
+471	1270
+472	1270
+473	1270
+474	1269
+475	1269
+476	1269
+477	1269
+478	1267
+479	1267
+480	1267
+481	1267
+482	1267
+483	1267
+484	1267
+485	1267
+486	1265
+487	1265
+488	1265
+489	1265
+490	1265
+491	1265
+492	1265
+493	1265
+494	1265
+495	1265
+496	1265
+497	1265
+498	1265
+499	1265
+500	1265
+501	1265
+502	1265
+503	1265
+504	1265
+505	1265
+506	1265
+507	1263
+508	1263
+509	1263
+510	1263
+511	1263
+512	1263
+513	1263
+514	1263
+515	1263
+516	1263
+517	1263
+518	1263
+519	1263
+520	1263
+521	1263
+522	1263
+523	1263
+524	1263
+525	1263
+526	1263
+527	1263
+528	1263
+529	1263
+530	1263
+531	1263
+532	1263
+533	1263
+534	1263
+535	1263
+536	1263
+537	1263
+538	1259
+539	1258
+540	1258
+541	1258
+542	1258
+543	1258
+544	1258
+545	1258
+546	1258
+547	1258
+548	1258
+549	1258
+550	1258
+551	1258
+552	1258
+553	1258
+554	1258
+555	1258
+556	1258
+557	1258
+558	1258
+559	1258
+560	1258
+561	1258
+562	1258
+563	1258
+564	1258
+565	1258
+566	1258
+567	1258
+568	1258
+569	1257
+570	1257
+571	1257
+572	1257
+573	1256
+574	1256
+575	1256
+576	1254
+577	1254
+578	1254
+579	1254
+580	1254
+581	1254
+582	1253
+583	1252
+584	1252
+585	1252
+586	1252
+587	1252
+588	1252
+589	1252
+590	1252
+591	1252
+592	1252
+593	1252
+594	1252
+595	1252
+596	1252
+597	1252
+598	1252
+599	1252
+600	1252
+601	1252
+602	1252
+603	1252
+604	1252
+605	1251
+606	1251
+607	1251
+608	1251
+609	1251
+610	1251
+611	1251
+612	1251
+613	1250
+614	1250
+615	1250
+616	1250
+617	1250
+618	1250
+619	1250
+620	1250
+621	1250
+622	1250
+623	1250
+624	1250
+625	1250
+626	1250
+627	1250
+628	1250
+629	1250
+630	1250
+631	1250
+632	1250
+633	1250
+634	1250
+635	1250
+636	1250
+637	1250
+638	1250
+639	1250
+640	1250
+641	1250
+642	1250
+643	1250
+644	1250
+645	1250
+646	1250
+647	1250
+648	1250
+649	1250
+650	1250
+651	1250
+652	1250
+653	1250
+654	1248
+655	1248
+656	1248
+657	1248
+658	1248
+659	1248
+660	1248
+661	1248
+662	1248
+663	1248
+664	1248
+665	1248
+666	1248
+667	1248
+668	1248
+669	1248
+670	1248
+671	1248
+672	1248
+673	1248
+674	1248
+675	1248
+676	1248
+677	1248
+678	1248
+679	1248
+680	1248
+681	1248
+682	1248
+683	1248
+684	1248
+685	1248
+686	1248
+687	1248
+688	1248
+689	1248
+690	1248
+691	1248
+692	1248
+693	1248
+694	1248
+695	1247
+696	1247
+697	1247
+698	1247
+699	1247
+700	1247
+701	1247
+702	1247
+703	1247
+704	1247
+705	1247
+706	1246
+707	1246
+708	1245
+709	1245
+710	1245
+711	1245
+712	1245
+713	1245
+714	1245
+715	1245
+716	1245
+717	1245
+718	1245
+719	1245
+720	1245
+721	1245
+722	1245
+723	1245
+724	1245
+725	1245
+726	1245
+727	1245
+728	1245
+729	1245
+730	1245
+731	1245
+732	1245
+733	1245
+734	1245
+735	1245
+736	1245
+737	1245
+738	1245
+739	1245
+740	1245
+741	1245
+742	1245
+743	1245
+744	1245
+745	1245
+746	1245
+747	1244
+748	1244
+749	1244
+750	1244
+751	1244
+752	1243
+753	1243
+754	1241
+755	1241
+756	1241
+757	1241
+758	1241
+759	1241
+760	1241
+761	1241
+762	1241
+763	1241
+764	1241
+765	1241
+766	1241
+767	1241
+768	1241
+769	1241
+770	1241
+771	1241
+772	1241
+773	1241
+774	1241
+775	1241
+776	1241
+777	1241
+778	1241
+779	1241
+780	1241
+781	1241
+782	1241
+783	1241
+784	1239
+785	1239
+786	1239
+787	1239
+788	1239
+789	1239
+790	1239
+791	1239
+792	1239
+793	1239
+794	1239
+795	1239
+796	1239
+797	1239
+798	1239
+799	1239
+800	1239
+801	1239
+802	1239
+803	1239
+804	1239
+805	1239
+806	1239
+807	1239
+808	1239
+809	1239
+810	1239
+811	1239
+812	1239
+813	1239
+814	1239
+815	1239
+816	1239
+817	1239
+818	1239
+819	1239
+820	1239
+821	1239
+822	1239
+823	1239
+824	1239
+825	1239
+826	1239
+827	1239
+828	1239
+829	1239
+830	1239
+831	1239
+832	1239
+833	1239
+834	1239
+
+
+Objective after improvement phase: 1239
+Swap Time: 25
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 40470
+C_ij cons done
+		
+Model constructed time: 26
+		
+
+
+-----------------------------------------------------------
+Fix-and-optimize
+Time (s.)	Obj		Oper		Size
+-----------------------------------------------------------
+27		1237		Inv		0.05
+27		1233		Slots		0.01
+29		1229		Slots		0.02
+29		1224		Inv		0.06
+29		1224		Inv		0.07
+34		1221		Slots		0.03
+53		1216		Slots		0.04
+53		1203		Inv		0.08
+54		1203		Exams		0.05
+54		1202		Exams		0.06
+60		1201		Slots		0.05
+90		1197		Slots		0.06
+91		1196		Inv		0.09
+107		1196		Slots		0.05
+108		1195		Exams		0.07
+108		1174		Inv		0.1
+138		1156		Slots		0.06
+139		1150		Inv		0.11
+140		1146		Inv		0.12
+142		1142		Slots		0.05
+146		1138		Exams		0.08
+151		1136		Slots		0.06
+152		1124		Inv		0.13
+153		1113		Inv		0.14
+163		1111		Slots		0.07
+169		1110		Exams		0.09
+199		1089		Slots		0.08
+217		1089		Slots		0.07
+224		1083		Slots		0.08
+226		1070		Inv		0.15
+227		1062		Inv		0.16
+230		1046		Inv		0.17
+234		1039		Exams		0.1
+245		1024		Exams		0.11
+275		1018		Slots		0.09
+305		997		Slots		0.08
+335		982		Slots		0.07
+336		982		Slots		0.06
+366		982		Slots		0.07
+396		982		Slots		0.06
+400		964		Inv		0.18
+401		964		Slots		0.05
+407		963		Slots		0.06
+411		958		Inv		0.19
+441		955		Inv		0.2
+445		954		Exams		0.12
+475		953		Slots		0.07
+480		950		Slots		0.06
+488		949		Slots		0.07
+492		945		Inv		0.19
+502		945		Exams		0.13
+532		944		Slots		0.08
+545		935		Exams		0.14
+575		927		Slots		0.07
+585		927		Slots		0.06
+615		919		Exams		0.15
+Objective: 919
+Bound: 917
+Total Time: 615

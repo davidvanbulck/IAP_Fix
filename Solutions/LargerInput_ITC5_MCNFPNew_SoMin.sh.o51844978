@@ -1,0 +1,1260 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+Slot 0 has bound 422
+Slot 1 has bound 185
+Slot 2 has bound 0
+Slot 3 has bound 238
+Slot 4 has bound 85
+Slot 5 has bound 0
+Slot 6 has bound 222
+Slot 7 has bound 115
+Slot 8 has bound 0
+Slot 9 has bound 307
+Slot 10 has bound 99
+Slot 11 has bound 0
+Slot 12 has bound 253
+Slot 13 has bound 71
+Slot 14 has bound 0
+Slot 15 has bound 297
+Slot 16 has bound 155
+Slot 17 has bound 0
+Slot 18 has bound 244
+Slot 19 has bound 89
+Slot 20 has bound 0
+Slot 21 has bound 217
+Slot 22 has bound 126
+Slot 23 has bound 0
+Slot 24 has bound 303
+Slot 25 has bound 84
+Slot 26 has bound 0
+Slot 27 has bound 216
+Slot 28 has bound 134
+Slot 29 has bound 0
+Slot 30 has bound 321
+Slot 31 has bound 123
+Slot 32 has bound 0
+Slot 33 has bound 112
+Slot 34 has bound 115
+Slot 35 has bound 0
+Slot 36 has bound 249
+Slot 37 has bound 328
+Slot 0 chosen
+New bound: 422
+Slot 1 has bound 31
+Slot 2 has bound 0
+Slot 3 has bound 58
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 49
+Slot 7 has bound 19
+Slot 8 has bound 0
+Slot 9 has bound 88
+Slot 10 has bound 16
+Slot 11 has bound 0
+Slot 12 has bound 51
+Slot 13 has bound 1
+Slot 14 has bound 0
+Slot 15 has bound 87
+Slot 16 has bound 20
+Slot 17 has bound 0
+Slot 18 has bound 51
+Slot 19 has bound 12
+Slot 20 has bound 0
+Slot 21 has bound 34
+Slot 22 has bound 14
+Slot 23 has bound 0
+Slot 24 has bound 78
+Slot 25 has bound 6
+Slot 26 has bound 0
+Slot 27 has bound 56
+Slot 28 has bound 13
+Slot 29 has bound 0
+Slot 30 has bound 65
+Slot 31 has bound 13
+Slot 32 has bound 0
+Slot 33 has bound 8
+Slot 34 has bound 18
+Slot 35 has bound 0
+Slot 36 has bound 48
+Slot 37 has bound 79
+Slot 9 chosen
+New bound: 510
+Slot 1 has bound 2
+Slot 2 has bound 0
+Slot 3 has bound 10
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 13
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 7
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 15 has bound 32
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 9
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 2
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 21
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 10
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 20
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 9
+Slot 37 has bound 25
+Slot 15 chosen
+New bound: 542
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 1
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 1
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 37 has bound 2
+Slot 37 chosen
+New bound: 544
+Slot 1 has bound 0
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 1 chosen
+New bound: 544
+Slot 2 has bound 0
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 2 chosen
+New bound: 544
+Slot 3 has bound 0
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 3 chosen
+New bound: 544
+Slot 4 has bound 0
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 4 chosen
+New bound: 544
+Slot 5 has bound 0
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 5 chosen
+New bound: 544
+Slot 6 has bound 0
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 6 chosen
+New bound: 544
+Slot 7 has bound 0
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 7 chosen
+New bound: 544
+Slot 8 has bound 0
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 8 chosen
+New bound: 544
+Slot 10 has bound 0
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 10 chosen
+New bound: 544
+Slot 11 has bound 0
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 11 chosen
+New bound: 544
+Slot 12 has bound 0
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 12 chosen
+New bound: 544
+Slot 13 has bound 0
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 13 chosen
+New bound: 544
+Slot 14 has bound 0
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 14 chosen
+New bound: 544
+Slot 16 has bound 0
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 16 chosen
+New bound: 544
+Slot 17 has bound 0
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 17 chosen
+New bound: 544
+Slot 18 has bound 0
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 18 chosen
+New bound: 544
+Slot 19 has bound 0
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 19 chosen
+New bound: 544
+Slot 20 has bound 0
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 20 chosen
+New bound: 544
+Slot 21 has bound 0
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 21 chosen
+New bound: 544
+Slot 22 has bound 0
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 22 chosen
+New bound: 544
+Slot 23 has bound 0
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 23 chosen
+New bound: 544
+Slot 24 has bound 0
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 24 chosen
+New bound: 544
+Slot 25 has bound 0
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 25 chosen
+New bound: 544
+Slot 26 has bound 0
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 26 chosen
+New bound: 544
+Slot 27 has bound 0
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 27 chosen
+New bound: 544
+Slot 28 has bound 0
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 28 chosen
+New bound: 544
+Slot 29 has bound 0
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 29 chosen
+New bound: 544
+Slot 30 has bound 0
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 30 chosen
+New bound: 544
+Slot 31 has bound 0
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 31 chosen
+New bound: 544
+Slot 32 has bound 0
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 32 chosen
+New bound: 544
+Slot 33 has bound 0
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 33 chosen
+New bound: 544
+Slot 34 has bound 0
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 34 chosen
+New bound: 544
+Slot 35 has bound 0
+Slot 36 has bound 0
+Slot 35 chosen
+New bound: 544
+Slot 36 has bound 0
+Slot 36 chosen
+New bound: 544
+All slots considered. Have a look at total inv needed...
+Bound min: 545 thanks to: 2
+Bound min: 545 thanks to: 1
+Bound min: 546 thanks to: 2
+Bound min: 546 thanks to: 1
+Bound min: 547 thanks to: 2
+Bound min: 547 thanks to: 1
+Bound min: 548 thanks to: 2
+Bound min: 548 thanks to: 1
+Bound min: 549 thanks to: 2
+Bound min: 549 thanks to: 1
+Bound min: 550 thanks to: 2
+Bound min: 550 thanks to: 1
+Bound min: 551 thanks to: 2
+Bound min: 551 thanks to: 1
+Bound min: 552 thanks to: 2
+Bound min: 552 thanks to: 1
+Bound min: 553 thanks to: 2
+Bound min: 553 thanks to: 1
+Bound min: 554 thanks to: 2
+Bound min: 554 thanks to: 1
+Bound min: 555 thanks to: 2
+Bound min: 555 thanks to: 1
+Bound min: 556 thanks to: 2
+Bound min: 556 thanks to: 1
+Bound min: 557 thanks to: 2
+Bound min: 557 thanks to: 1
+Bound min: 558 thanks to: 2
+Bound min: 558 thanks to: 1
+Bound min: 559 thanks to: 2
+Bound min: 559 thanks to: 1
+Bound min: 560 thanks to: 2
+Bound min: 560 thanks to: 1
+Bound min: 561 thanks to: 2
+Bound min: 561 thanks to: 1
+Bound min: 562 thanks to: 2
+Bound min: 562 thanks to: 1
+Bound min: 563 thanks to: 2
+Bound min: 563 thanks to: 1
+Bound min: 564 thanks to: 2
+Bound min: 564 thanks to: 1
+Bound min: 565 thanks to: 2
+Bound min: 565 thanks to: 1
+Bound min: 566 thanks to: 2
+Bound min: 566 thanks to: 1
+Bound min: 567 thanks to: 2
+Bound min: 567 thanks to: 1
+Bound min: 568 thanks to: 2
+Bound min: 568 thanks to: 1
+Bound min: 569 thanks to: 2
+Bound min: 569 thanks to: 1
+Bound min: 570 thanks to: 2
+Bound min: 570 thanks to: 1
+Bound min: 571 thanks to: 2
+Bound min: 571 thanks to: 1
+Bound min: 572 thanks to: 2
+Bound min: 572 thanks to: 1
+Bound min: 573 thanks to: 2
+Bound min: 573 thanks to: 1
+Bound min: 574 thanks to: 2
+Bound min: 574 thanks to: 1
+Bound min: 575 thanks to: 2
+Bound min: 575 thanks to: 1
+Bound min: 576 thanks to: 2
+Bound min: 576 thanks to: 1
+Bound min: 577 thanks to: 2
+Bound min: 577 thanks to: 1
+Bound min: 578 thanks to: 2
+Bound min: 578 thanks to: 1
+Bound min: 579 thanks to: 2
+Bound min: 579 thanks to: 1
+Bound min: 580 thanks to: 2
+Bound min: 580 thanks to: 1
+Bound min: 581 thanks to: 2
+Bound min: 581 thanks to: 1
+Bound min: 582 thanks to: 2
+Bound min: 582 thanks to: 1
+Bound min: 583 thanks to: 2
+Bound min: 583 thanks to: 1
+Bound min: 584 thanks to: 2
+Bound min: 584 thanks to: 1
+Bound min: 585 thanks to: 2
+Bound min: 585 thanks to: 1
+Bound min: 586 thanks to: 2
+Bound min: 586 thanks to: 1
+Bound min: 587 thanks to: 2
+Bound min: 587 thanks to: 1
+Bound min: 588 thanks to: 2
+Bound min: 588 thanks to: 1
+Bound min: 589 thanks to: 2
+Bound min: 589 thanks to: 1
+Bound min: 590 thanks to: 2
+Bound min: 590 thanks to: 1
+Bound min: 591 thanks to: 2
+Bound min: 591 thanks to: 1
+Bound min: 592 thanks to: 2
+Bound min: 592 thanks to: 1
+Bound min: 593 thanks to: 2
+Bound min: 593 thanks to: 1
+Bound min: 594 thanks to: 2
+Bound min: 594 thanks to: 1
+Bound min: 595 thanks to: 2
+Bound min: 595 thanks to: 1
+Bound min: 596 thanks to: 2
+Bound min: 596 thanks to: 1
+Bound min: 597 thanks to: 2
+Bound min: 597 thanks to: 1
+Bound min: 598 thanks to: 2
+Bound min: 598 thanks to: 1
+Bound min: 599 thanks to: 2
+Bound min: 599 thanks to: 1
+Bound min: 600 thanks to: 2
+Bound min: 600 thanks to: 1
+Bound min: 601 thanks to: 2
+Bound min: 601 thanks to: 1
+Bound min: 602 thanks to: 2
+Bound min: 602 thanks to: 1
+Bound min: 603 thanks to: 2
+Bound min: 603 thanks to: 1
+Bound min: 604 thanks to: 2
+Bound min: 604 thanks to: 1
+Bound min: 605 thanks to: 2
+Bound min: 605 thanks to: 1
+Bound min: 606 thanks to: 2
+Bound min: 606 thanks to: 1
+Bound min: 607 thanks to: 2
+Bound min: 607 thanks to: 1
+Bound min: 608 thanks to: 2
+Bound min: 608 thanks to: 1
+Bound min: 609 thanks to: 2
+Bound min: 609 thanks to: 1
+Bound min: 610 thanks to: 2
+Bound min: 610 thanks to: 1
+Bound min: 611 thanks to: 2
+Bound min: 611 thanks to: 1
+Bound min: 612 thanks to: 2
+Bound min: 612 thanks to: 1
+Bound min: 613 thanks to: 2
+Bound min: 613 thanks to: 1
+Bound min: 614 thanks to: 2
+Bound min: 614 thanks to: 1
+Bound min: 615 thanks to: 2
+Bound min: 615 thanks to: 1
+Bound min: 616 thanks to: 2
+Bound min: 616 thanks to: 1
+Bound min: 617 thanks to: 2
+Bound min: 617 thanks to: 1
+Bound min: 618 thanks to: 2
+Bound min: 618 thanks to: 1
+Bound min: 619 thanks to: 2
+Bound min: 619 thanks to: 1
+Bound min: 620 thanks to: 2
+Bound min: 620 thanks to: 1
+Bound min: 621 thanks to: 2
+Bound min: 621 thanks to: 1
+Bound min: 622 thanks to: 2
+Bound min: 622 thanks to: 1
+Bound min: 623 thanks to: 2
+Bound min: 623 thanks to: 1
+Bound min: 624 thanks to: 2
+Bound min: 624 thanks to: 1
+Bound min: 625 thanks to: 2
+Bound min: 625 thanks to: 1
+Bound min: 626 thanks to: 2
+Bound min: 626 thanks to: 1
+Bound min: 627 thanks to: 2
+Bound min: 627 thanks to: 1
+Bound min: 628 thanks to: 2
+Bound min: 628 thanks to: 1
+Bound min: 629 thanks to: 2
+Bound min: 629 thanks to: 1
+Bound min: 630 thanks to: 2
+Bound min: 630 thanks to: 1
+Bound min: 631 thanks to: 2
+Bound min: 631 thanks to: 1
+Bound min: 632 thanks to: 2
+Bound min: 632 thanks to: 1
+Bound min: 633 thanks to: 2
+Bound min: 633 thanks to: 1
+Bound min: 634 thanks to: 2
+Bound min: 634 thanks to: 1
+Bound min: 635 thanks to: 2
+Bound min: 635 thanks to: 1
+Bound min: 636 thanks to: 2
+Bound min: 636 thanks to: 1
+Bound min: 637 thanks to: 2
+Bound min: 637 thanks to: 1
+Bound min: 638 thanks to: 2
+Bound min: 638 thanks to: 1
+Bound min: 639 thanks to: 2
+Bound min: 639 thanks to: 1
+Bound min: 640 thanks to: 2
+Bound min: 640 thanks to: 1
+Bound min: 641 thanks to: 2
+Bound min: 641 thanks to: 1
+Bound min: 642 thanks to: 2
+Bound min: 642 thanks to: 1
+Bound min: 643 thanks to: 2
+Bound min: 643 thanks to: 1
+Bound min: 644 thanks to: 2
+Bound min: 644 thanks to: 1
+Bound min: 645 thanks to: 2
+Bound min: 645 thanks to: 1
+Bound min: 646 thanks to: 2
+Bound min: 646 thanks to: 1
+Bound min: 647 thanks to: 2
+Bound min: 647 thanks to: 1
+Bound min: 648 thanks to: 2
+Bound min: 648 thanks to: 1
+
+
+
+------------------------------------
+Bound minimal contacts: 648
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 7677 rows, 228901 columns and 458034 nonzeros
+Model fingerprint: 0x410e81ad
+Variable types: 7444 continuous, 221457 integer (221457 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 4e+03]
+  RHS range        [1e+00, 4e+03]
+Presolve removed 1214 rows and 2022 columns
+Presolve time: 0.95s
+Presolved: 6463 rows, 226879 columns, 453321 nonzeros
+Variable types: 924 continuous, 225955 integer (225955 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.01s
+
+Solved with primal simplex
+
+Root relaxation: objective 0.000000e+00, 74724 iterations, 1.58 seconds (1.52 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0       0.0000000    0.00000  0.00%     -    2s
+
+Explored 1 nodes (74724 simplex iterations) in 3.07 seconds (2.94 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+
+Warm start: 5070
+
+
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 224785
+C_ij cons done
+		
+Model constructed time: 87
+		
+
+
+-------------
+ OPTIMIZE IP 
+-------------
+
+
+Optimize
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 25939870 rows, 453686 columns and 78254613 nonzeros
+Model fingerprint: 0x35195335
+Variable types: 7444 continuous, 446242 integer (446242 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 4e+03]
+  RHS range        [1e+00, 4e+03]
+
+Processing MIP start from previous solve: 0 nodes explored in subMIP, total elapsed time 8s
+Processing MIP start from previous solve: 0 nodes explored in subMIP, total elapsed time 16s
+Processing MIP start from previous solve: 0 nodes explored in subMIP, total elapsed time 22s
+MIP start from previous solve produced solution with objective 5070 (22.70s)
+Loaded MIP start from previous solve with objective 5070
+Processed MIP start in 23.27 seconds (13.72 work units)
+
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 10611 columns (presolve time = 10s)...
+Presolve removed 1018 rows and 11629 columns (presolve time = 16s)...
+Presolve removed 101323 rows and 13187 columns (presolve time = 24s)...
+Presolve removed 101323 rows and 13187 columns (presolve time = 25s)...
+Presolve removed 101323 rows and 13187 columns (presolve time = 38s)...
+Presolve removed 101323 rows and 13187 columns (presolve time = 44s)...
+Presolve removed 101323 rows and 13432 columns (presolve time = 48s)...
+Presolve removed 101323 rows and 13432 columns (presolve time = 57s)...
+Presolve removed 101323 rows and 13432 columns (presolve time = 64s)...
+Presolve removed 101323 rows and 13432 columns (presolve time = 65s)...
+Presolve removed 101323 rows and 13432 columns (presolve time = 73s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 80s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 83s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 86s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 92s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 95s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 100s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 105s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 110s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 115s)...
+Presolve removed 101504 rows and 13613 columns (presolve time = 120s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 128s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 141s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 147s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 151s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 160s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 167s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 173s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 180s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 183s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 185s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 192s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 195s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 207s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 211s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 217s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 223s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 225s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 230s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 247s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 254s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 255s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 260s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 265s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 270s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 275s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 280s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 297s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 306s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 311s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 321s)...
+Presolve removed 101504 rows and 13635 columns (presolve time = 331s)...
+Presolve removed 101504 rows and 13635 columns
+Presolve time: 330.71s
+Presolved: 25838366 rows, 440051 columns, 77949030 nonzeros
+Variable types: 924 continuous, 439127 integer (439127 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.17s
+
+Barrier statistics:
+ Dense cols : 105
+ Free vars  : 5381
+ AA' NZ     : 2.172e+05
+ Factor NZ  : 6.677e+05 (roughly 60 MB of memory)
+ Factor Ops : 4.033e+07 (less than 1 second per iteration)
+ Threads    : 4
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -6.18041794e+04  5.37718948e+00  2.59e+00 9.50e+01  4.59e+00   475s
+   1  -3.95985036e+04  1.75956817e+04  1.67e-01 2.79e+01  1.36e+00   475s
+   2  -2.03244050e+04  1.17196672e+04  7.25e-03 1.58e+01  6.20e-01   475s
+   3  -8.65333811e+03  2.36434695e+03  1.59e-05 3.00e+00  1.42e-01   475s
+   4  -2.14987780e+03  7.09268966e+02  1.24e-06 8.92e-01  3.50e-02   475s
+   5  -6.86040314e+02  2.29196237e+02  3.15e-07 2.89e-01  1.05e-02   475s
+   6  -8.83927169e+01  1.28538778e+01  2.86e-08 1.01e-02  9.05e-04   475s
+   7  -9.24209570e-02  3.44640843e-02  2.35e-12 8.41e-06  1.09e-06   475s
+   8  -9.38622693e-08  3.44671454e-08  6.92e-14 8.43e-12  1.22e-12   475s
+   9  -6.28762502e-11  4.34530767e-11  2.15e-14 2.88e-12  1.22e-15   475s
+
+Barrier solved model in 9 iterations and 475.32 seconds (304.30 work units)
+Optimal objective -6.28762502e-11
+
+
+Root crossover log...
+
+   19720 DPushes remaining with DInf 0.0000000e+00               475s
+Concurrent spin time: 0.14s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    8935   -0.0000000e+00   0.000000e+00   0.000000e+00    477s
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    8935    0.0000000e+00   0.000000e+00   0.000000e+00    477s
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root crossover log...
+
+       0 DPushes remaining with DInf 0.0000000e+00               489s
+
+   44429 PPushes remaining with PInf 0.0000000e+00               491s
+   39120 PPushes remaining with PInf 0.0000000e+00               496s
+   33186 PPushes remaining with PInf 0.0000000e+00               501s
+   27012 PPushes remaining with PInf 0.0000000e+00               511s
+   23495 PPushes remaining with PInf 0.0000000e+00               523s
+   19595 PPushes remaining with PInf 0.0000000e+00               538s

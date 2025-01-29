@@ -1,0 +1,318 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+
+
+
+------------------------------------
+Bound maximal contacts: 1386
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+-------------
+ SWAP PHASE 
+-------------
+
+
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 1968 rows, 13718 columns and 27518 nonzeros
+Model fingerprint: 0x80224be9
+Variable types: 1885 continuous, 11833 integer (11833 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+01, 9e+01]
+  Bounds range     [1e+00, 7e+02]
+  RHS range        [1e+00, 9e+02]
+Presolve removed 289 rows and 304 columns
+Presolve time: 0.05s
+Presolved: 1679 rows, 13414 columns, 26756 nonzeros
+Variable types: 152 continuous, 13262 integer (13262 binary)
+
+Root relaxation: objective 3.870600e+04, 4323 iterations, 0.08 seconds (0.08 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    38706.000000 38706.0000  0.00%     -    0s
+
+Explored 1 nodes (4323 simplex iterations) in 0.16 seconds (0.14 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 38706 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.870600000000e+04, best bound 3.870600000000e+04, gap 0.0000%
+MCNFP Time: 0
+
+
+---------------------------
+SWAP PHASE 
+Iter.	 Obj
+---------------------------
+Objective before improvement phase: 878
+1	889
+2	908
+3	917
+4	922
+5	922
+6	924
+7	929
+8	936
+9	937
+10	938
+11	943
+12	952
+13	966
+14	973
+15	975
+16	977
+17	977
+18	979
+19	979
+20	984
+21	987
+22	992
+23	992
+24	994
+25	994
+26	997
+27	1002
+28	1002
+29	1010
+30	1017
+31	1018
+32	1018
+33	1021
+34	1026
+35	1028
+36	1033
+37	1034
+38	1037
+39	1040
+40	1040
+41	1044
+42	1050
+43	1051
+44	1051
+45	1051
+46	1055
+47	1055
+48	1056
+49	1059
+50	1059
+51	1061
+52	1069
+53	1072
+54	1074
+55	1074
+56	1075
+57	1075
+58	1077
+59	1077
+60	1077
+61	1085
+62	1086
+63	1086
+64	1086
+65	1086
+66	1086
+67	1086
+68	1087
+69	1087
+70	1090
+71	1090
+72	1090
+73	1090
+74	1090
+75	1090
+76	1091
+77	1093
+78	1093
+79	1094
+80	1094
+81	1094
+82	1096
+83	1096
+84	1097
+85	1098
+86	1098
+87	1098
+88	1098
+89	1098
+90	1098
+91	1099
+92	1101
+93	1101
+94	1101
+95	1101
+96	1101
+97	1101
+98	1102
+99	1102
+100	1102
+101	1102
+102	1102
+103	1103
+104	1103
+105	1103
+106	1104
+107	1104
+108	1106
+109	1106
+110	1106
+111	1110
+112	1111
+113	1111
+114	1111
+115	1111
+116	1111
+117	1111
+118	1111
+119	1111
+120	1111
+121	1111
+122	1112
+123	1112
+124	1112
+125	1114
+126	1114
+127	1114
+128	1114
+129	1114
+130	1114
+131	1116
+132	1116
+133	1116
+134	1116
+135	1117
+136	1117
+137	1117
+138	1117
+139	1117
+140	1117
+141	1117
+142	1117
+143	1117
+144	1117
+145	1117
+146	1117
+147	1117
+148	1117
+149	1117
+150	1117
+151	1117
+152	1117
+153	1117
+154	1117
+155	1117
+156	1117
+157	1117
+158	1117
+159	1117
+160	1117
+161	1117
+162	1117
+163	1117
+164	1117
+165	1117
+166	1117
+167	1117
+168	1117
+169	1117
+170	1117
+171	1117
+172	1117
+173	1117
+174	1117
+175	1117
+176	1117
+177	1117
+178	1117
+179	1117
+180	1117
+181	1117
+182	1117
+183	1117
+184	1117
+185	1117
+
+
+Objective after improvement phase: 1117
+Swap Time: 4
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 19124
+C_ije vars and cons done: 546556
+C_ij cons done: 19124
+		
+Model constructed time: 5
+		
+
+
+-----------------------------------------------------------
+Fix-and-optimize
+Time (s.)	Obj		Oper		Size
+-----------------------------------------------------------
+6		1117		Slots		0.01
+36		1117		Slots		0.02
+66		1117		Exams		0.05
+96		1117		Exams		0.04
+126		1117		Slots		0.01
+156		1117		Slots		0.01
+157		1117		Inv		0.05
+162		1118		Exams		0.03
+192		1119		Exams		0.04
+222		1119		Exams		0.03
+229		1119		Exams		0.04
+230		1119		Slots		0.01
+230		1119		Inv		0.06
+231		1120		Inv		0.07
+232		1122		Inv		0.08
+233		1122		Inv		0.09
+263		1122		Inv		0.1
+265		1123		Inv		0.09
+295		1123		Exams		0.05
+325		1123		Slots		0.02
+355		1123		Exams		0.04
+386		1123		Slots		0.01
+416		1123		Inv		0.1
+424		1124		Inv		0.09
+445		1125		Inv		0.1
+453		1125		Exams		0.03
+483		1125		Inv		0.11
+513		1125		Exams		0.04
+518		1125		Exams		0.03
+548		1125		Slots		0.01
+578		1125		Exams		0.04
+608		1126		Slots		0.01
+Objective: 1126
+Bound: 1213
+Total Time: 608

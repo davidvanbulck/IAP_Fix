@@ -1,0 +1,369 @@
+To use as heuristic: --instance .. --mcnfp .. --model .. --heur ..
+To use as validator: --instance .. --solution .. --model [2=Min, 3=Max] --validator 1
+--model: 1 = preferences, 2 = contact min, 3 = contact max
+Computing a bound...
+
+
+
+------------------------------------
+Bound maximal contacts: 988
+------------------------------------
+
+
+
+
+
+--------------
+ CREATE MCNFP 
+--------------
+
+
+Set parameter TokenServer to value "licgurobi.ugent.be"
+Set parameter TimeLimit to value 7200
+Set parameter Threads to value 6
+
+
+-------------
+ SWAP PHASE 
+-------------
+
+
+
+
+Computing warm start...
+
+
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Red Hat Enterprise Linux 8.8 (Ootpa)")
+
+CPU model: AMD EPYC 7552 48-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 96 physical cores, 96 logical processors, using up to 6 threads
+
+Non-default parameters:
+TimeLimit  7200
+Threads  6
+
+Optimize a model with 1546 rows, 8760 columns and 17598 nonzeros
+Model fingerprint: 0x46da4212
+Variable types: 1467 continuous, 7293 integer (7293 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+01, 6e+01]
+  Bounds range     [1e+00, 4e+02]
+  RHS range        [1e+00, 7e+02]
+Presolve removed 190 rows and 240 columns
+Presolve time: 0.04s
+Presolved: 1356 rows, 8520 columns, 17040 nonzeros
+Variable types: 0 continuous, 8520 integer (8520 binary)
+
+Root relaxation: objective 1.266400e+04, 2670 iterations, 0.03 seconds (0.03 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    12664.000000 12664.0000  0.00%     -    0s
+
+Explored 1 nodes (2670 simplex iterations) in 0.09 seconds (0.10 work units)
+Thread count was 6 (of 96 available processors)
+
+Solution count 1: 12664 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.266400000000e+04, best bound 1.266400000000e+04, gap 0.0000%
+MCNFP Time: 0
+
+
+---------------------------
+SWAP PHASE 
+Iter.	 Obj
+---------------------------
+Objective before improvement phase: 615
+1	617
+2	617
+3	623
+4	623
+5	626
+6	634
+7	641
+8	646
+9	654
+10	654
+11	663
+12	668
+13	671
+14	673
+15	675
+16	676
+17	678
+18	687
+19	705
+20	705
+21	707
+22	709
+23	709
+24	714
+25	714
+26	714
+27	717
+28	723
+29	723
+30	725
+31	732
+32	732
+33	732
+34	732
+35	732
+36	735
+37	737
+38	737
+39	737
+40	737
+41	737
+42	737
+43	737
+44	737
+45	738
+46	739
+47	739
+48	739
+49	739
+50	739
+51	739
+52	739
+53	741
+54	742
+55	742
+56	742
+57	746
+58	746
+59	746
+60	746
+61	746
+62	746
+63	746
+64	746
+65	746
+66	746
+67	746
+68	746
+69	746
+70	746
+71	746
+72	746
+73	748
+74	748
+75	761
+76	763
+77	766
+78	766
+79	766
+80	769
+81	769
+82	770
+83	773
+84	773
+85	773
+86	773
+87	773
+88	773
+89	773
+90	773
+91	773
+92	773
+93	775
+94	775
+95	775
+96	775
+97	775
+98	775
+99	775
+100	775
+101	775
+102	775
+103	775
+104	775
+105	775
+106	775
+107	775
+108	775
+109	776
+110	776
+111	776
+112	777
+113	777
+114	777
+115	777
+116	777
+117	777
+118	777
+119	777
+120	777
+121	777
+122	777
+123	777
+124	777
+125	777
+126	777
+127	777
+128	777
+129	777
+130	777
+131	777
+132	777
+133	777
+134	777
+135	777
+136	777
+137	777
+138	777
+139	777
+140	777
+141	777
+142	777
+143	777
+144	777
+145	777
+146	777
+147	777
+148	777
+149	777
+150	777
+151	777
+152	777
+153	777
+154	777
+155	777
+156	778
+157	778
+158	778
+159	778
+160	778
+161	778
+162	778
+163	778
+164	778
+165	778
+166	778
+167	778
+168	778
+169	778
+170	778
+171	778
+172	778
+173	778
+174	778
+175	778
+176	778
+177	778
+178	778
+179	778
+180	778
+181	778
+182	778
+183	778
+184	778
+185	778
+186	778
+187	778
+188	778
+189	778
+190	779
+191	779
+192	779
+193	779
+194	779
+195	779
+196	779
+197	779
+198	779
+199	779
+200	779
+201	779
+202	779
+203	779
+204	779
+205	779
+206	779
+207	779
+208	779
+209	779
+210	779
+211	779
+212	779
+213	779
+214	779
+215	779
+216	779
+217	779
+218	779
+219	779
+220	779
+221	779
+222	779
+223	779
+224	779
+225	779
+226	779
+227	779
+228	779
+229	779
+230	779
+231	779
+232	779
+233	779
+234	779
+235	779
+236	779
+237	779
+238	779
+239	779
+240	779
+
+
+Objective after improvement phase: 779
+Swap Time: 4
+
+
+Adding contact reducing/maximizing variables...
+C_ij vars done: 38552
+C_ije vars and cons done: 445014
+C_ij cons done: 38552
+		
+Model constructed time: 5
+		
+
+
+-----------------------------------------------------------
+Fix-and-optimize
+Time (s.)	Obj		Oper		Size
+-----------------------------------------------------------
+35		779		Slots		0.01
+65		779		Slots		0.01
+95		779		Slots		0.01
+125		779		Slots		0.01
+155		779		Slots		0.01
+185		779		Exams		0.05
+215		779		Slots		0.01
+215		779		Inv		0.05
+245		779		Slots		0.01
+249		779		Exams		0.04
+280		779		Slots		0.01
+310		779		Slots		0.01
+310		779		Inv		0.06
+340		779		Slots		0.01
+370		779		Slots		0.01
+370		779		Inv		0.07
+371		779		Inv		0.08
+401		779		Inv		0.09
+431		779		Exams		0.05
+461		779		Exams		0.04
+462		779		Inv		0.08
+474		779		Inv		0.09
+504		779		Slots		0.01
+530		779		Inv		0.1
+532		779		Exams		0.03
+562		779		Slots		0.01
+592		779		Exams		0.04
+622		779		Slots		0.01
+Objective: 779
+Bound: 2864
+Total Time: 622
