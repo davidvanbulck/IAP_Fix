@@ -30,11 +30,11 @@ int computeContactsInput(std::vector<std::vector<int>>& xVars, std::vector<exam_
 			{
 				if (i < j && xVars[j][e]> EPS)
 				{
-					//if(ModelNumber == 2 || Invigilators[i].Group.compare(Invigilators[j].Group) != 0){
+					if(ModelNumber == 2 || Invigilators[i].Group.compare(Invigilators[j].Group) != 0){
 						// j also assigned to e
 						if (contacts[i][j] == 0) obj++;
 						contacts[i][j]++;
-					//}
+					}
 				}
 			}
 		}	
@@ -144,6 +144,16 @@ void solutionValidator(std::vector<invigilator_class>& Invigilators, std::vector
 		}
 	}
 
+	// Check for duplicate invigilator names
+	std::set<int> invigilatorNames;
+	for (int i = 0; i < Invigilators.size(); i++) {
+		if(invigilatorNames.count(Invigilators[i].Number)){
+			std::cout << "WARNING: Invigilator " << Invigilators[i].Number << " present more than once" << std::endl;
+		} else {
+			invigilatorNames.insert(Invigilators[i].Number);
+		}
+	}
+
 	// infValue should be 0 for the instance to be feasible
 	int objValue = 0, infValue = 0;
 
@@ -153,7 +163,7 @@ void solutionValidator(std::vector<invigilator_class>& Invigilators, std::vector
 			for (int e2 = e1+1; e2 < Exams.size(); e2++) {
 				if (xVarsSol[i][e1] == 1 && xVarsSol[i][e2]==1) {
 					if (Exams[e1].TimeSlots[0] == Exams[e2].TimeSlots[0]) {
-						std::cout << "Violation of C1 for invigilator " <<i+1 <<'\n';
+						std::cout << "Violation of C1 (overlapping exams) for invigilator " <<i+1 << " (" << Invigilators[i].Number << ") in slot " << Exams[e1].TimeSlots[0] <<'\n';
 						infValue++;
 					}
 				}
@@ -165,7 +175,7 @@ void solutionValidator(std::vector<invigilator_class>& Invigilators, std::vector
 	for (int i = 0; i < Invigilators.size(); i++) {
 		for (int e = 0; e < Exams.size(); e++) {
 			if (Invigilators[i].AvailabilitiesExam[e] < xVarsSol[i][e]) {
-				std::cout << "Violation of C2 for invigilator " << i+1 << " and exam " << e+1 << '\n';
+				std::cout << "Violation of C2 (availability) for invigilator " << i+1 << " (" << Invigilators[i].Number << ") and exam " << e+1 << '\n';
 				infValue++;
 			}
 		}
@@ -178,11 +188,11 @@ void solutionValidator(std::vector<invigilator_class>& Invigilators, std::vector
 			count += xVarsSol[i][e];
 		}
 		if (count < Invigilators[i].MinimumWorkload) {
-			std::cout << "Violation of C3 (minimum) for invigilator " << i+1 << '\n';
+			std::cout << "Violation of C3 (" << count << " vs. minimum of " << Invigilators[i].MinimumWorkload << ") for invigilator " << i+1 << " (" << Invigilators[i].Number << ")" << '\n';
 			infValue++;
 		}
 		else if(count> Invigilators[i].MaximumWorkload) {
-			std::cout << "Violation of C3 (maximum) for invigilator " << i+1 << '\n';
+			std::cout << "Violation of C3 (" << count << " vs. maximum of " << Invigilators[i].MinimumWorkload << ") for invigilator " << i+1 << " (" << Invigilators[i].Number << ")" << '\n';
 			infValue++;
 		}
 	}
@@ -194,7 +204,7 @@ void solutionValidator(std::vector<invigilator_class>& Invigilators, std::vector
 			count += xVarsSol[i][e];
 		}
 		if (count != Exams[e].Demand) {
-			std::cout << "Violation of C5 for exam " << e+1 << '\n';
+			std::cout << "Violation of C5 (not enough or too much invigilators) for exam " << e+1 << '\n';
 			infValue++;
 		}
 	}
