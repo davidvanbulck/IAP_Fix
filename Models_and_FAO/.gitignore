@@ -1,0 +1,5 @@
+# Ignore .o files
+*.o 
+
+# Executable
+my_gurobi_project
