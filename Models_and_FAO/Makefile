@@ -19,7 +19,7 @@ LIB = -L$(GUROBI_HOME)/lib
 GUROBI_LIB = -lgurobi_c++ -lgurobi95
 
 # Target executable
-TARGET = my_gurobi_project
+TARGET = scheduler
 
 # Source files
 SRCS = $(wildcard *.cpp)

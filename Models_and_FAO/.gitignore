@@ -2,4 +2,4 @@
 *.o 
 
 # Executable
-my_gurobi_project
+scheduler
